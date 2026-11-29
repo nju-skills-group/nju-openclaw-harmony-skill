@@ -1,0 +1,46 @@
+{
+  "retrieved_date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "registry_url": "https://clawhub.ai/api/v1/skills/release-notes-generator",
+  "download_url": "https://clawhub.ai/api/v1/download?slug=release-notes-generator&version=1.0.0",
+  "version": "1.0.0",
+  "license_declaration": "MIT-0 (skill-card.md and registry latestVersion.license)",
+  "files": [
+    {
+      "path": "source/registry-metadata.json",
+      "sha256": "c9f4b4e793c073a9b372ff8c1e5d00b51f1443296da40be2aef268322cf00d03",
+      "bytes": 5419
+    },
+    {
+      "path": "source/release-notes-generator-1.0.0.zip",
+      "sha256": "6010a0729ba3c688a423d8397f1ca808603fb6fbb66599a5dbe68f4957cdc557",
+      "bytes": 5146
+    },
+    {
+      "path": "source/upstream-1.0.0/_meta.json",
+      "sha256": "3a6ddd23ed745b414c31198c426d2a92ad880619474faed2f360f633880749f9",
+      "bytes": 142
+    },
+    {
+      "path": "source/upstream-1.0.0/evals/evals.json",
+      "sha256": "b7af2b503c6beceb1eb630083fa783cf83924e68a4f4cd7433266483d28ff5e5",
+      "bytes": 974
+    },
+    {
+      "path": "source/upstream-1.0.0/README.md",
+      "sha256": "1da5aec06af4d4ece938ceac0bec34a77b3813007683cefa3537d5ef6c70a98d",
+      "bytes": 1452
+    },
+    {
+      "path": "source/upstream-1.0.0/skill-card.md",
+      "sha256": "90a6759c997a9e000f3a4a17a132bda5a8f8f2630f7e6ed98e9229601c2f9978",
+      "bytes": 1733
+    },
+    {
+      "path": "source/upstream-1.0.0/SKILL.md",
+      "sha256": "e30e2a954d0602155fdc2a6f1a4ad19820a389157139bd180f60e1bdc7d0ffbd",
+      "bytes": 4216
+    }
+  ],
+  "archive_note": "ZIP not committed; original download URL and SHA-256 retained for provenance. Extracted five-file source is included."
+}

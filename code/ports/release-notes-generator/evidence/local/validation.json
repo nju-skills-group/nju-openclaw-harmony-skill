@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-29",
+  "status": "passed",
+  "scope": "local static packaging validation only; no OpenClaw or Xiaoyi behavioral run",
+  "skill_creator_quick_validate": "passed with Python -X utf8; first default GBK decoding attempt failed",
+  "description_chars": 122,
+  "body_lines": 67,
+  "checks": {
+    "name_matches_directory": true,
+    "name_valid": true,
+    "description_within_chinese_limit": true,
+    "semver_valid": true,
+    "no_tool_or_script_dependencies": true,
+    "upstream_eval_inputs_preserved": true,
+    "no_utf8_bom": true,
+    "only_required_runtime_files": true,
+    "zip_crc_ok": true,
+    "zip_layout_ok": true,
+    "zip_matches_sources": true
+  },
+  "archive": "dist/release-notes-generator-0.1.0.zip (local artifact, rebuild from source)",
+  "archive_sha256": "5c6965f74d09f1f57dc735c022532b3e9959672654712d3d4ce53c26e1251845"
+}

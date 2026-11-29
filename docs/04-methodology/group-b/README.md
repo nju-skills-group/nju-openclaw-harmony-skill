@@ -105,3 +105,7 @@ E组提交涉及6个实际测试样本，覆盖提示执行、网络服务、脚
 - [调用链与证据边界](harness/weather-call-chain.md)
 
 以上材料随本 PR 待审阅，不将旧宿主业务结果或静态扫描通过计作完整鸿蒙 Skill 成功。
+
+## 娄懿：Release Notes Generator 移植
+
+[移植工程与对照](../../../code/ports/release-notes-generator/README.md) · [原端基线](skill-baselines/e2/release-notes-generator/baseline-record.md) · [Harness 调用链](harness/release-notes-generator-call-chain.md) · [一页摘要](harness/release-notes-generator-summary.md)。Windows Work 核心业务测试通过，语言/格式部分偏差；资源库和 Skill 广场有 1.0.0 上架记录，与本地实测 0.1.0 分开登记。

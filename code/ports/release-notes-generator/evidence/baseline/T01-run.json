@@ -1,0 +1,10 @@
+{
+  "case": "T01",
+  "sessionId": "ffeaf016-061a-4782-b02c-87bcef4a0d4e",
+  "startedUtc": "2026-11-29T12:03:43.7979477Z",
+  "finishedUtc": "2026-11-29T12:05:07.0436161Z",
+  "exitCode": 0,
+  "model": "a1-deepseek/deepseek-flash",
+  "mode": "embedded agent --local",
+  "prompt": "请先读取并使用已安装的 release-notes 技能完成以下请求。\n\n帮我根据以下 commit 记录生成一份中文的发版说明：\nfeat(auth): 新增企业微信登录\nfix(db): 修复并发导致的数据死锁\nchore: 更新 README.md\nBREAKING CHANGE: 移除 v1 版本的 API 接口"
+}
