@@ -1,0 +1,4 @@
+{
+  "version": "1.2.0",
+  "toolDependencies": ["bilibili_job_start", "bilibili_job_status", "bilibili_job_confirm"]
+}

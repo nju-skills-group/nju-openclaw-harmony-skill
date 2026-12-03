@@ -1,0 +1,32 @@
+[
+  {
+    "provider": "codex",
+    "daily": [
+      {
+        "date": "2026-11-14",
+        "modelBreakdowns": [
+          {"modelName": "sample-orchid-7k2m", "cost": 1.25},
+          {"modelName": "sample-fern-8f3n", "cost": "3.00"}
+        ]
+      },
+      {
+        "date": "2026-11-15",
+        "modelBreakdowns": [
+          {"modelName": "sample-orchid-7k2m", "cost": "2.75"},
+          {"modelName": "sample-fern-8f3n", "cost": 0.5}
+        ]
+      }
+    ]
+  },
+  {
+    "provider": "claude",
+    "daily": [
+      {
+        "date": "2026-11-15",
+        "modelBreakdowns": [
+          {"modelName": "sample-cedar-4m8q", "cost": 0.75}
+        ]
+      }
+    ]
+  }
+]
