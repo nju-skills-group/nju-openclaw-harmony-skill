@@ -22,7 +22,7 @@
 
 把 16 个引擎的查询模板与特殊参数集中放入 `references/engines.md`。小艺按任务选择引擎，对关键词做一次 UTF-8 URL 编码，再用内置 `web_fetch` 顺序读取结果。跨引擎合并时按页面去重并保留来源。规程区分有结果、无结果和不可读，遇到不可读页面时返回查询链接；使用 `web_search` 补充时单列“小艺联网搜索”。
 
-**结果。** 作者在 OpenClaw 中用「鸿蒙系统」实测 16 个配置入口中的 14 个。仅 Bing CN 和 Bing INT 返回完整列表，360 和搜狗返回部分摘要，其余 10 个已测入口未取得可用结果。可用引擎过少，暂未上架。[逐入口测试与问题记录](../multi-search-engine/issues.md) · [引擎表](../multi-search-engine/platform/multi-search-engine/references/engines.md) · [小艺包](packages/multi-search-engine-xiaoyi-2.2.0.zip)
+**结果。** 作者在小艺 Work 中用「鸿蒙系统」实测 16 个配置入口中的 14 个。仅 Bing CN 和 Bing INT 返回完整列表，360 和搜狗返回部分摘要，其余 10 个已测入口未取得可用结果。可用引擎过少，暂未上架。[逐入口测试与问题记录](../multi-search-engine/issues.md) · [引擎表](../multi-search-engine/platform/multi-search-engine/references/engines.md) · [小艺包](packages/multi-search-engine-xiaoyi-2.2.0.zip)
 
 ## 3. wechat-article-search：将公众号原文核验纳入检索流程
 
@@ -36,6 +36,8 @@
 |---|---|---|
 | 公开视频版 1.1.0 | 用内置网络工具访问公开视频、分 P、热门和排行榜等公开入口，校验返回状态；受限时给官方页面。将投稿流程收窄为准备文案并引导用户进入创作中心 | 已打包。保留公开查询和投稿准备；下载、高权限操作与自动投稿不在这条路线的交付范围内 |
 | All-in-One 1.2.0 | 小艺侧调用启动、查询状态、确认三个云插件接口；后端复用下载、热榜、播放、投稿、字幕、追踪六个 Python 模块，用 SQLite 保存任务状态，容器管理运行依赖 | 已有平台包和后端工程。作者确认服务器部署仍是阻碍，未上架；线上端到端运行尚待验证 |
+
+小艺 Work 实测 8 项公开接口查询：热门、字幕列表和弹幕可用，全站榜单与期数列表不稳定，视频详情、指定期内容和分区榜单重复失败。[逐接口测试与问题记录](../bilibili/issues.md)
 
 完整版增加了长任务、账号与素材管理。按工程说明，当前按单账号、单个受信任操作者设计。完成服务器部署后，若公开供多人使用，还需解决用户身份、任务和素材隔离。轻量版可以独立解释功能裁剪，完整版可用于说明保留原功能带来的部署成本。[部署说明](../bilibili/bilibili-xiaoyi-full/README.md) · [轻量包](packages/bilibili-public-video-xiaoyi-1.1.0.zip) · [完整版小艺包](packages/bilibili-all-in-one-xiaoyi-1.2.0-skill.zip) · [开发包](packages/bilibili-all-in-one-xiaoyi-1.2.0-dev.zip)
 
