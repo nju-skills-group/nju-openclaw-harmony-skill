@@ -1,0 +1,13 @@
+﻿case_id,entry,status,tested_at,client_system_model,skill_version,input_file,actual_output_file,invocation_evidence,notes
+T01,,pending,,,0.1.0,,,,
+T02,,pending,,,0.1.0,,,,
+T03,,pending,,,0.1.0,,,,
+T04,,pending,,,0.1.0,,,,
+T05,,pending,,,0.1.0,,,,
+T06,,pending,,,0.1.0,,,,
+T07,,pending,,,0.1.0,,,,
+T08,,pending,,,0.1.0,,,,
+T09,,pending,,,0.1.0,,,,
+W01,windows-work-manual-install,passed-visible-checks,2026-11-29T19:31:12+08:00,Windows Work; client and model unknown,,,,W01-explicit-load.png,See W01-observation.md; screenshot omits input and tool return
+W02,windows-work-manual-install,passed-visible-checks,2026-11-29,Windows Work; version and model unknown,,,,W02-missing-input.md,User pasted reply; no source screenshot
+W03,windows-work-manual-install,core-pass-language-format-partial,2026-11-29T20:09:26+08:00,Windows Work; model and version unknown,,,W03-english-comparison.md,User pasted skill-view step,English body; Chinese explanations; heading depth differs

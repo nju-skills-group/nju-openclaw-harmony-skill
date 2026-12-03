@@ -1,0 +1,26 @@
+{
+  "sessionId": "965f7e78-d8e0-485c-abb4-ac2332d22ed8",
+  "exitCode": 0,
+  "startedUtc": "2026-11-29T12:05:28.4139199Z",
+  "finishedUtc": "2026-11-29T12:06:02.2429316Z",
+  "modelRequested": "a1-deepseek/deepseek-flash",
+  "mode": "embedded agent --local",
+  "agentMeta": {
+    "provider": "a1-deepseek",
+    "model": "deepseek-flash",
+    "usage": {
+      "input": 2669,
+      "output": 246,
+      "cacheRead": 14208,
+      "cacheWrite": 0,
+      "total": 17123,
+      "cost": {
+        "total": 0
+      }
+    }
+  },
+  "stopReason": "stop",
+  "aborted": false,
+  "traceMessages": 5,
+  "sourceSkillSha256": "e30e2a954d0602155fdc2a6f1a4ad19820a389157139bd180f60e1bdc7d0ffbd"
+}

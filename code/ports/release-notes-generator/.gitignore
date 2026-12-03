@@ -1,0 +1,4 @@
+.local/
+evidence/private/
+dist/
+source/*.zip

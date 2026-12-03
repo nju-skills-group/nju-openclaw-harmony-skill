@@ -1,0 +1,47 @@
+{
+  "reviewed_date": "2026-11-29",
+  "files": [
+    {
+      "path": "src/skills/loading/local-loader.ts",
+      "ref": "59cb447",
+      "blob_sha": "6c1603aa02245eb5e2fad4452f6c091e6d10dd54",
+      "url": "https://github.com/openclaw/openclaw/blob/59cb447/src/skills/loading/local-loader.ts"
+    },
+    {
+      "path": "src/skills/loading/workspace-skill-sources.ts",
+      "ref": "59cb447",
+      "blob_sha": "d77e363f0b2ca43cf74ed26d1030177443fee97f",
+      "url": "https://github.com/openclaw/openclaw/blob/59cb447/src/skills/loading/workspace-skill-sources.ts"
+    },
+    {
+      "path": "src/agents/tools/installed-skill-tools.ts",
+      "ref": "59cb447",
+      "blob_sha": "536ad21da8a15383fdee72747732f7fefae14b64",
+      "url": "https://github.com/openclaw/openclaw/blob/59cb447/src/agents/tools/installed-skill-tools.ts"
+    },
+    {
+      "path": "src/agents/embedded-agent-runner/skill-runtime.ts",
+      "ref": "59cb447",
+      "blob_sha": "0e601906c141fc19b6ea4da266645a70b8473df8",
+      "url": "https://github.com/openclaw/openclaw/blob/59cb447/src/agents/embedded-agent-runner/skill-runtime.ts"
+    },
+    {
+      "path": "src/agents/embedded-agent-runner/run/attempt.ts",
+      "ref": "59cb447",
+      "blob_sha": "725cb4af1be3cd98be12fb712eb4d9f867bb6c7b",
+      "url": "https://github.com/openclaw/openclaw/blob/59cb447/src/agents/embedded-agent-runner/run/attempt.ts"
+    },
+    {
+      "path": "src/agents/embedded-agent-runner/run/attempt-execution-phase.ts",
+      "ref": "59cb447",
+      "blob_sha": "e9ba1e46ff749200fc470d4fd4b15af22a702255",
+      "url": "https://github.com/openclaw/openclaw/blob/59cb447/src/agents/embedded-agent-runner/run/attempt-execution-phase.ts"
+    },
+    {
+      "path": "src/agents/embedded-agent-runner/run/attempt-session-runtime-prepare.ts",
+      "ref": "59cb447",
+      "blob_sha": "216613e08b393698fdbb69a8dff8f87bbff766b6",
+      "url": "https://github.com/openclaw/openclaw/blob/59cb447/src/agents/embedded-agent-runner/run/attempt-session-runtime-prepare.ts"
+    }
+  ]
+}

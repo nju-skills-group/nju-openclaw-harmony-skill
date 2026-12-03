@@ -1,0 +1,10 @@
+{
+  "case": "T02",
+  "sessionId": "965f7e78-d8e0-485c-abb4-ac2332d22ed8",
+  "startedUtc": "2026-11-29T12:05:28.4139199Z",
+  "finishedUtc": "2026-11-29T12:06:02.2429316Z",
+  "exitCode": 0,
+  "model": "a1-deepseek/deepseek-flash",
+  "mode": "embedded agent --local",
+  "prompt": "请先读取并使用已安装的 release-notes 技能完成以下请求。\n\nGenerate a changelog for these commits:\nfeat: add dark mode support\nfix: resolve memory leak in worker thread\ndocs: update installation guide"
+}

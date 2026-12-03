@@ -1,0 +1,20 @@
+{
+  "T01": {
+    "source_body_exact_match": true,
+    "receipt": "T01-receipt.json",
+    "answer": "T01-answer.md",
+    "trace": "T01-trace.json"
+  },
+  "T02": {
+    "source_body_exact_match": true,
+    "receipt": "T02-receipt.json",
+    "answer": "T02-answer.md",
+    "trace": "T02-trace.json"
+  },
+  "T02-chinese-wrapper": {
+    "source_body_exact_match": true,
+    "receipt": "T02-chinese-wrapper-receipt.json",
+    "answer": "T02-chinese-wrapper-answer.md",
+    "trace": "T02-chinese-wrapper-trace.json"
+  }
+}
