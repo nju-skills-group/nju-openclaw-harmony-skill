@@ -54,8 +54,8 @@
 5. **正式干活**：遵循 `docs/05-protocols/git-workflow.md` 的分支与 PR 规范提交贡献。
 
 ```bash
-git clone https://github.com/nju-skills-group/nju-openclaw-harmony-skill.git
-cd nju-openclaw-harmony-skill
+git clone https://github.com/Shishi-w/openclaw-harmony-skill.git
+cd openclaw-harmony-skill
 ```
 
 ## 普查成果
@@ -68,11 +68,6 @@ cd nju-openclaw-harmony-skill
 - [G1-M1：自建 Agent 框架交付总结](docs/experiment/g1-m1-delivery-summary-2026-11-08.md)
 - [实验 C：调用路径个人复测](docs/experiment/experiment-c-independent-report-2026-11-14.md)
 - [OpenClaw Skill 迁移到鸿蒙：格式、选型与验收](docs/05-protocols/openclaw-to-harmonyos-skill-porting-guide.md)
-
-## 丙组研究成果
-
-- [丙组成果总入口](docs/04-methodology/group-c/README.md)
-- [丙组最终研究总结报告（结项审阅版）](docs/04-methodology/group-c/final-report-2026-12-04.md)
 
 ## 五、协作与沟通
 

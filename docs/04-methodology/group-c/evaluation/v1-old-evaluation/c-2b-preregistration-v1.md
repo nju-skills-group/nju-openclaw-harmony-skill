@@ -91,7 +91,7 @@
 
 以上夹具的脚本、响应文件与测试应用工程须在首次执行前保存路径与哈希；本文件只冻结**参数口径**，不替代夹具本身的哈希登记。
 
-已成型部分（S04-03a/b、S05-01/02、S06-03、S08-03 共 6 类）的自检结果与逐文件 `sha256` 登记在 [`code/skill-vm/fixtures/manifest.json`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/fixtures/manifest.json)，执行过程见 [批次 04](c-2b-batch04-static-and-fixtures.md)；S09-02/S09-03 需鸿蒙测试应用，尚无法登记。夹具位置仍待 P5 决定，迁移时须用 `selfcheck.py --write-manifest` 重算。
+已成型部分（S04-03a/b、S05-01/02、S06-03、S08-03 共 6 类）的自检结果与逐文件 `sha256` 登记在 [`code/skill-vm/fixtures/manifest.json`](../../../../code/skill-vm/fixtures/manifest.json)，执行过程见 [批次 04](c-2b-batch04-static-and-fixtures.md)；S09-02/S09-03 需鸿蒙测试应用，尚无法登记。夹具位置仍待 P5 决定，迁移时须用 `selfcheck.py --write-manifest` 重算。
 
 ## 6. 工具链验证的预注册判据
 

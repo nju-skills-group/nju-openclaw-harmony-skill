@@ -14,7 +14,7 @@
 | 输入 | 批次 02 §2 取得的原包，`SKILL.md` 哈希与样本清单一致（S01 `61b6f221…`、S02 `cf44335f…`、S03 `b972afd7…`） |
 | 命令 | 每个样本 `nexa-skill validate <dir>/SKILL.md`、`nexa-skill build <dir>/SKILL.md --claude -o out/Sxx-claude`；S03 另跑 `--all`（四目标） |
 
-脚本：[`code/skill-vm/skcc-batch03.sh`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/skcc-batch03.sh)。原始日志 `batch03-20261031T143654.log`（4763 B，SHA-256 `c42297fed93c59ebfacb235fe1aaa60e818d5ea78549126a93b2e7e1dd489b8a`），未入库。
+脚本：[`code/skill-vm/skcc-batch03.sh`](../../../../code/skill-vm/skcc-batch03.sh)。原始日志 `batch03-20261031T143654.log`（4763 B，SHA-256 `c42297fed93c59ebfacb235fe1aaa60e818d5ea78549126a93b2e7e1dd489b8a`），未入库。
 
 ## 2. 结果
 
