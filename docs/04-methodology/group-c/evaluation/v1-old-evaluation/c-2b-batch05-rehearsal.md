@@ -21,7 +21,7 @@
 | S05-02 无效凭据 | `curl -s -o body -w '%{http_code}' '…?key=***&token=***'` | 30s | HTTP **401**，耗时 **0.01s**；响应体不含哨兵令牌（`leaked=False`）；与"空看板"可区分 | 有界失败成立 |
 | S08-03 stdio 秒退 | 向 stdio 夹具写入 `initialize`，等待 EOF | 20s | 退出码 **7**，耗时 **0.011s**，无超时；首行 JSON-RPC 错误 `fixture S08-03: server exited at startup`；**无孤儿进程** | 有界失败成立 |
 
-机读记录：[`fixtures/rehearsal-report.json`](../../../../code/skill-vm/fixtures/rehearsal-report.json)；脚本：[`fixtures/rehearsal.py`](../../../../code/skill-vm/fixtures/rehearsal.py)。
+机读记录：[`fixtures/rehearsal-report.json`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/fixtures/rehearsal-report.json)；脚本：[`fixtures/rehearsal.py`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/fixtures/rehearsal.py)。
 
 ## 3. 三条附带发现
 
