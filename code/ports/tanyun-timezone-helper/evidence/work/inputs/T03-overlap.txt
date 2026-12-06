@@ -1,0 +1,26 @@
+请使用 tanyun-timezone-helper 技能处理下面的 JSON，只返回最终 JSON 对象。
+
+{
+  "action": "overlap",
+  "duration_minutes": 30,
+  "participants": [
+    {
+      "id": "A",
+      "offset": "UTC+08:00",
+      "start": "2026-12-01T16:00",
+      "end": "2026-12-01T18:00"
+    },
+    {
+      "id": "B",
+      "offset": "UTC+00:00",
+      "start": "2026-12-01T09:00",
+      "end": "2026-12-01T11:00"
+    },
+    {
+      "id": "C",
+      "offset": "UTC-05:00",
+      "start": "2026-12-01T04:30",
+      "end": "2026-12-01T06:00"
+    }
+  ]
+}

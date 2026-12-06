@@ -1,0 +1,16 @@
+{
+  "owner": "tobewin",
+  "slug": "timezone-helper",
+  "source_version": "1.0.0",
+  "adaptation_name": "tanyun-timezone-helper",
+  "adaptation_version": "0.1.1",
+  "license": "MIT-0",
+  "fetched_utc": "2026-11-28T22:19:30.753932+08:00",
+  "files": {
+    "LICENSE.txt": "075d3caa6b49b892db8b162e58589649c501c6866066d4c1d8832eafb3242fa7",
+    "SKILL.md": "00450b770985f6503277cb66c618c8d87895e25deb990361245e880f42f21531",
+    "references/cities.md": "bbd63e149e1f73575fa0960b1b47e87ddd160cb6dc70869215bd490fe1853df0",
+    "skill-card.md": "3c81b8c9714689bfccb0e590ad3ae93c5a7bc09b9105c7e0e45d1e7f7c0ba4e7"
+  },
+  "version_api": "https://clawhub.ai/api/v1/skills/timezone-helper/versions/1.0.0?ownerHandle=tobewin"
+}

@@ -1,0 +1,1 @@
+{"skill":"tanyun-timezone-helper","version":"0.1.1","status":"ok","result":{"utc":"2026-11-30T18:30Z","targets":[{"id":"印度","offset":"UTC+05:30","local":"2026-12-01T00:00"},{"id":"UTC","offset":"UTC+00:00","local":"2026-11-30T18:30"}]},"error":null}
