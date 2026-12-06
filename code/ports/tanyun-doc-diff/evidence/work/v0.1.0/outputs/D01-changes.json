@@ -1,0 +1,1 @@
+{"skill":"tanyun-doc-diff","version":"0.1.0","status":"ok","result":{"old_lines":4,"new_lines":4,"added":[{"line":2,"text":"预算：120元"},{"line":4,"text":"截止：周五"}],"deleted":[{"line":2,"text":"预算：100元"},{"line":4,"text":"备注：旧版"}],"unchanged_lines":2},"error":null}

@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-06",
+  "command": "Python313/python.exe -B testing/test_compare.py",
+  "test_count": 14,
+  "passed": 14,
+  "exit_code": 0,
+  "scope": "Local Python unit and CLI tests only",
+  "remote_python_version": "3.12.10 (user-reported version query only)",
+  "work_script_execution": "not_run",
+  "platform_import": "not_run",
+  "published": false
+}

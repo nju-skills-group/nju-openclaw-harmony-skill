@@ -1,0 +1,91 @@
+{
+  "skill": {
+    "slug": "doc-diff",
+    "displayName": "Document Diff"
+  },
+  "version": {
+    "version": "1.0.0",
+    "createdAt": 1773626839937,
+    "changelog": "Initial release: compare two files and generate a structured diff report",
+    "changelogSource": "user",
+    "license": "MIT-0",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "size": 2264,
+        "sha256": "b6b5f5d318329ad816c0b9d669d4028d474d0e8896296c060ee8c36c935ddaeb",
+        "contentType": "text/markdown"
+      },
+      {
+        "path": "skill-card.md",
+        "size": 2291,
+        "sha256": "2d121bad27eff3603d791cc97b672066473515ed8b2ca0e254f5612aad1a0e73",
+        "contentType": "text/markdown"
+      }
+    ],
+    "security": {
+      "status": "clean",
+      "hasWarnings": true,
+      "checkedAt": 1789179809539,
+      "model": null,
+      "hasScanResult": true,
+      "sha256hash": "98ade55f21d8c7935e59bc6ffbb0e93d67728ccfcdf41faf130c25fa3f920c3d",
+      "scanners": {
+        "skillspector": {
+          "status": "suspicious",
+          "normalizedStatus": "suspicious",
+          "score": 24,
+          "severity": "MEDIUM",
+          "recommendation": "CAUTION",
+          "issueCount": 4,
+          "checkedAt": 1789179809539
+        },
+        "llm": {
+          "status": "clean",
+          "verdict": "benign",
+          "normalizedStatus": "clean",
+          "confidence": "high",
+          "summary": "This skill does what it says: compares user-chosen files and reports differences, with minor cautions about output language and safe path handling.",
+          "dimensions": [
+            {
+              "detail": "Reading and comparing local files is expected for this purpose, but users should only provide paths they intend the agent to inspect; the sample diff commands do not show safer path handling such as quoting or an end-of-options delimiter.",
+              "label": "Credentials",
+              "name": "environment_proportionality",
+              "rating": "note"
+            },
+            {
+              "detail": "No installer, scripts, dependencies, network retrieval, or executable payloads are present; metadata only declares a requirement for the diff binary.",
+              "label": "Install Mechanism",
+              "name": "install_mechanism",
+              "rating": "ok"
+            },
+            {
+              "detail": "The activation wording is broad for file/document comparison requests and the report language is hard-coded to Chinese, but these are usability and scoping notes rather than evidence of hidden or harmful behavior.",
+              "label": "Instruction Scope",
+              "name": "instruction_scope",
+              "rating": "note"
+            },
+            {
+              "detail": "The skill contains no persistence, privilege escalation, credential handling, memory writing, background workers, or tool hijacking instructions.",
+              "label": "Persistence & Privilege",
+              "name": "persistence_privilege",
+              "rating": "ok"
+            },
+            {
+              "detail": "The artifact is coherent with its stated purpose: it asks for two file or directory paths, runs diff-style comparisons, and summarizes the changes.",
+              "label": "Purpose & Capability",
+              "name": "purpose_capability",
+              "rating": "ok"
+            }
+          ],
+          "guidance": "Before installing, expect this skill to inspect the two files or directories you ask it to compare and to produce its report in Chinese. Use it only with files you intend the agent to read, and prefer agents or workflows that pass file paths safely rather than concatenating raw paths into shell commands.",
+          "findings": "[SQP-1] expected: The trigger scope covers ordinary file and document diff requests, which matches the skill purpose; tighter wording would reduce accidental invocation but does not create a security concern by itself.\n[SQP-3] unexpected: The mandatory Chinese output is not necessary for a generic document diff skill and may surprise users, but it does not add sensitive access or unsafe authority.\n[T09] expected: Using diff on user-supplied paths is central to the skill; the artifact would be stronger if it explicitly required safe argument passing, quoting, and -- before paths to avoid shell or option injection in a naive implementation.",
+          "agenticRiskFindings": null,
+          "riskSummary": null,
+          "model": null,
+          "checkedAt": 1789179809539
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-06",
+  "scope": "Local unit and CLI tests in final repository layout; not Work regression",
+  "python_version": "3.12.14",
+  "command": "python -B testing/test_compare.py",
+  "test_count": 14,
+  "passed": 14,
+  "exit_code": 0,
+  "source_hashes_verified": true,
+  "platform_status": "user screenshot: listed; channel publishing review pending",
+  "final_platform_package_byte_comparison": false,
+  "work_0_2_0_full_regression": false
+}
