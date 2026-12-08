@@ -1,0 +1,5 @@
+# 0.2.0 D05输入及回传定位
+用户截图中receipt报告：旧文本characters=19、lines=3、最大连续ASCII空格=1；新文本characters=20、lines=3、最大空格=1。按预定用例旧行应有两个空格，因此本次脚本收到的输入已与预定输入不同，不能将这一结果解释为脚本不区分空格。
+截图报告script_sha256=37e5a8484afe8b286de0d94a918a1340b00b8d8b649e964b5dadfe614af877f4；本地交付脚本SHA256=37e5a8484afe8b286de0d94a918a1340b00b8d8b649e964b5dadfe614af877f4。仅作内容哈希对照，截图文字不是独立宿主执行签名。
+result.json预览却显示时区助手tanyun-timezone-helper 0.1.1的缺偏移结果，与doc-diff receipt的status=ok不一致。可能是附件/预览/文件混淆，现阶段不能断定远端文件实际内容，应使用唯一文件名并下载检查。
+已准备固定JSON输入附件docdiff-D05-spaces-020-input.json，含真实双空格；SHA256=5843acab534c954ea829aa9aadf9c15a4966a53e328db8e9a7d8a6e3e52759a5。要求云电脑直接使用该文件字节，不让模型重写输入。随后以唯一文件名保存业务输出、回执和真实执行记录。

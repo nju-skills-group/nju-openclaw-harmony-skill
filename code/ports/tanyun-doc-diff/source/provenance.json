@@ -1,0 +1,14 @@
+{
+  "owner": "cnoder-wgh",
+  "slug": "doc-diff",
+  "source_version": "1.0.0",
+  "adaptation_name": "tanyun-doc-diff",
+  "adaptation_version": "0.2.0",
+  "license": "MIT-0",
+  "fetched_utc": "2026-11-28T22:19:30.830756+08:00",
+  "files": {
+    "SKILL.md": "b6b5f5d318329ad816c0b9d669d4028d474d0e8896296c060ee8c36c935ddaeb",
+    "skill-card.md": "2d121bad27eff3603d791cc97b672066473515ed8b2ca0e254f5612aad1a0e73"
+  },
+  "version_api": "https://clawhub.ai/api/v1/skills/doc-diff/versions/1.0.0?ownerHandle=cnoder-wgh"
+}
