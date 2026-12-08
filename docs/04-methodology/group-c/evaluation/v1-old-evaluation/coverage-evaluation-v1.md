@@ -3,7 +3,7 @@
 > 最终成果 **C-2**。版本 **v1.0（2026-10-31，C-2B 侧定稿，待 C-2A 共同签署）**。
 > 本报告只写**已有证据支持**的结论；凡未做的都标"未测/阻断"并写明缺什么。**全文不提供任何单一"覆盖率百分比"**，原因见 8.3。
 >
-> 附件：[C-2A 方法协议](c-2a-method-v1.md) · [27 个基础用例](c-2a-cases-v1.md) · [记录模板](c-2a-record-template.md) · [样本清单](c-2a-samples-v1.json) · [预注册参数](c-2b-preregistration-v1.md) · [批次 01：工具链最小验证](c-2b-toolchain-batch01.md) · [批次 02：样本溯源与原平台环境](c-2b-batch02-baseline-and-provenance.md) · [批次 03：L1 的 SkCC 路径](c-2b-toolchain-batch03.md) · [批次 04：静态机制与夹具自检](c-2b-batch04-static-and-fixtures.md) · [批次 05：故障分支演练](c-2b-batch05-rehearsal.md) · [未完成项台账](c-2b-open-items-v1.md) · 脚本 [`code/skill-vm/`](../../../../code/skill-vm/README.md)（含 [`fixtures/`](../../../../code/skill-vm/fixtures/README.md)）
+> 附件：[C-2A 方法协议](c-2a-method-v1.md) · [27 个基础用例](c-2a-cases-v1.md) · [记录模板](c-2a-record-template.md) · [样本清单](../c-2a-samples-v1.json) · [预注册参数](c-2b-preregistration-v1.md) · [批次 01：工具链最小验证](c-2b-toolchain-batch01.md) · [批次 02：样本溯源与原平台环境](c-2b-batch02-baseline-and-provenance.md) · [批次 03：L1 的 SkCC 路径](c-2b-toolchain-batch03.md) · [批次 04：静态机制与夹具自检](c-2b-batch04-static-and-fixtures.md) · [批次 05：故障分支演练](c-2b-batch05-rehearsal.md) · [未完成项台账](c-2b-open-items-v1.md) · 脚本 [`code/skill-vm/`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/README.md)（含 [`fixtures/`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/fixtures/README.md)）
 
 ## 0. 文档信息
 
@@ -39,7 +39,7 @@
 | 用例 | 27 个基础用例（每样本 3 个），每路径重复 3 次 | 见 [C-2A 用例](c-2a-cases-v1.md)；子场景执行前补编号（S04-03a/b） |
 | 规模上限 | 74 个精查样本、83,265 条初筛记录**都不是**本次分母 | 只用九样本 |
 
-样本清单（`SKILL.md` 哈希前 16 位，全长度见 [样本清单](c-2a-samples-v1.json)）：
+样本清单（`SKILL.md` 哈希前 16 位，全长度见 [样本清单](../c-2a-samples-v1.json)）：
 
 | ID | 等级 | 样本 | 版本 | `SKILL.md` SHA-256（前 16） | 原包 |
 | --- | --- | --- | --- | --- | --- |
@@ -294,13 +294,13 @@ S04–S09 的"版本"是 OpenClaw 提交号，不是语义版本；引用时必�
 
 | 证据 | 位置 | 核对方式 |
 | --- | --- | --- |
-| 样本取得与逐文件哈希 | [批次 02 §2–§3](c-2b-batch02-baseline-and-provenance.md) | [`fetch-samples-clawhub.py`](../../../../code/skill-vm/fetch-samples-clawhub.py)、[`verify-sample-package.py`](../../../../code/skill-vm/verify-sample-package.py) |
-| OpenClaw 环境与加载状态 | [批次 02 §4](c-2b-batch02-baseline-and-provenance.md) | [`openclaw-baseline.sh`](../../../../code/skill-vm/openclaw-baseline.sh)（不配模型即可跑） |
-| SkVM 阻断、SkCC 四目标、SkillSmith | [批次 01](c-2b-toolchain-batch01.md) | [`skvm-batch01.sh`](../../../../code/skill-vm/skvm-batch01.sh)、[`skcc-batch02.sh`](../../../../code/skill-vm/skcc-batch02.sh) |
-| L1 的 SkCC 与结构缺陷 | [批次 03](c-2b-toolchain-batch03.md) | [`skcc-batch03.sh`](../../../../code/skill-vm/skcc-batch03.sh) |
-| 静态障碍、夹具、SkVM 的 L1 补跑 | [批次 04](c-2b-batch04-static-and-fixtures.md) | [`fixtures/selfcheck.py`](../../../../code/skill-vm/fixtures/selfcheck.py)、[`skvm-batch04.sh`](../../../../code/skill-vm/skvm-batch04.sh) |
-| 三条故障分支的演练（不判定） | [批次 05](c-2b-batch05-rehearsal.md) | [`fixtures/rehearsal.py`](../../../../code/skill-vm/fixtures/rehearsal.py)、[`rehearsal-report.json`](../../../../code/skill-vm/fixtures/rehearsal-report.json) |
-| 夹具哈希登记 | [`fixtures/manifest.json`](../../../../code/skill-vm/fixtures/manifest.json) | `python3 selfcheck.py --write-manifest` 可重算 |
+| 样本取得与逐文件哈希 | [批次 02 §2–§3](c-2b-batch02-baseline-and-provenance.md) | [`fetch-samples-clawhub.py`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/fetch-samples-clawhub.py)、[`verify-sample-package.py`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/verify-sample-package.py) |
+| OpenClaw 环境与加载状态 | [批次 02 §4](c-2b-batch02-baseline-and-provenance.md) | [`openclaw-baseline.sh`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/openclaw-baseline.sh)（不配模型即可跑） |
+| SkVM 阻断、SkCC 四目标、SkillSmith | [批次 01](c-2b-toolchain-batch01.md) | [`skvm-batch01.sh`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/skvm-batch01.sh)、[`skcc-batch02.sh`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/skcc-batch02.sh) |
+| L1 的 SkCC 与结构缺陷 | [批次 03](c-2b-toolchain-batch03.md) | [`skcc-batch03.sh`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/skcc-batch03.sh) |
+| 静态障碍、夹具、SkVM 的 L1 补跑 | [批次 04](c-2b-batch04-static-and-fixtures.md) | [`fixtures/selfcheck.py`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/fixtures/selfcheck.py)、[`skvm-batch04.sh`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/skvm-batch04.sh) |
+| 三条故障分支的演练（不判定） | [批次 05](c-2b-batch05-rehearsal.md) | [`fixtures/rehearsal.py`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/fixtures/rehearsal.py)、[`rehearsal-report.json`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/fixtures/rehearsal-report.json) |
+| 夹具哈希登记 | [`fixtures/manifest.json`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/fixtures/manifest.json) | `python3 selfcheck.py --write-manifest` 可重算 |
 | 原始日志（未入库，按哈希核对） | 批次 01 §7、02 §7、03 §1、04 §7、05 §5 | 每份日志均记大小与 SHA-256 |
 
 三条自查命令（约 40 秒，无需网络与凭证）：

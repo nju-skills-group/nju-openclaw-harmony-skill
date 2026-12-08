@@ -2,7 +2,7 @@
 
 > 类型：静态分析 + 夹具自检。执行日期 2026-10-31（UTC 06:48–06:50），位置 WSL2 Ubuntu 20.04。
 > 起因三件：① 覆盖率报告的"静态障碍"仍有 6 格空着；② [预注册 §5](c-2b-preregistration-v1.md) 要求夹具"在首次执行前保存路径与哈希"，而夹具此前并不存在；③ [批次 03](c-2b-toolchain-batch03.md) 留了一句"SkVM 对 S01–S03 未补跑"。
-> 结论四件：① 九个样本的静态障碍全部落定，其中 **S01–S03 的依赖为零**，障碍只在运行时能力侧；② 六类夹具已成型并自检，5 个 PASS、1 个参数夹具、2 个需设备，哈希登记在 [`fixtures/manifest.json`](../../../../code/skill-vm/fixtures/manifest.json)；③ SkVM 的"未测 3/9"补跑后**同样是阻断**，口径变为阻断 9/9；④ 新增两处缺口，其中一处（S04-02 的夹具响应口径）必须由 C-2A 冻结。
+> 结论四件：① 九个样本的静态障碍全部落定，其中 **S01–S03 的依赖为零**，障碍只在运行时能力侧；② 六类夹具已成型并自检，5 个 PASS、1 个参数夹具、2 个需设备，哈希登记在 [`fixtures/manifest.json`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/fixtures/manifest.json)；③ SkVM 的"未测 3/9"补跑后**同样是阻断**，口径变为阻断 9/9；④ 新增两处缺口，其中一处（S04-02 的夹具响应口径）必须由 C-2A 冻结。
 
 本批**没有**推进的事：27 个用例仍 0 执行，目标运行仍 0/9，原平台基线仍未测。静态分析与夹具自检都不产生"能跑通"的证据。
 
@@ -17,7 +17,7 @@
 | 输入哈希 | S01 `61b6f2219b52b76b9266f9c435b2a355228ba4a86753e96c88e12c51f05f01aa`（12 文件）、S02 `cf44335ff427b91246ac9d9a44662ce6844f59310cdf25a1e4884fa55bd91a0f`（4 文件）、S03 `b972afd762a9a8557738d36f088e3d44cf612e8ddea3a3a8fb87793aa3bfdac3`（2 文件） |
 | 不需要什么 | 不需要模型凭证、不需要鸿蒙设备、不需要外网 |
 
-上表三个哈希与 [样本清单](c-2a-samples-v1.json) 的 `skill_md_sha256` 一致，因此本批的输入与批次 02/03 是同一份，不是重新取的包。
+上表三个哈希与 [样本清单](../c-2a-samples-v1.json) 的 `skill_md_sha256` 一致，因此本批的输入与批次 02/03 是同一份，不是重新取的包。
 
 ## 2. 静态障碍逐样本
 
@@ -56,7 +56,7 @@
 | S09-02 隐藏控件 | 测试应用隐藏"保存"按钮 | BLOCKED | 需鸿蒙测试应用与设备，本机无法成型 |
 | S09-03 权限撤销 | 撤销界面读取权限后运行 | BLOCKED | 需鸿蒙测试应用与运行时权限撤销 |
 
-登记文件：[`code/skill-vm/fixtures/manifest.json`](../../../../code/skill-vm/fixtures/manifest.json)，含每个文件的 `sha256`、自检观测值与 `selfcheck_sha256`。
+登记文件：[`code/skill-vm/fixtures/manifest.json`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/fixtures/manifest.json)，含每个文件的 `sha256`、自检观测值与 `selfcheck_sha256`。
 
 | 文件 | SHA-256（前 16 位） |
 | --- | --- |
