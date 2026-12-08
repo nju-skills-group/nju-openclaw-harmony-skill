@@ -25,7 +25,7 @@
 | 时钟与精度 | 记录时间 2026-10-31T05:15Z 起（UTC），本机时区 Asia/Shanghai |
 | 网络 | 大陆网络环境：raw.githubusercontent.com 不可达，github.com / api.github.com / registry.npmjs.org / static.rust-lang.org 可达 |
 
-固定输入为 [c-2a-samples-v1.json](c-2a-samples-v1.json) 中的 S04–S09，取自 OpenClaw 仓库 `d79ab6195d8d0566b285008bcc30c01a6ce368e2`。**六个 SKILL.md 的 SHA-256 与样本清单完全一致**，且补齐了逐文件清单（S04/S05/S08/S09 目录下只有 `SKILL.md`；S06 另有 `references/templates.json`、`scripts/meme.mjs`；S07 另有 `scripts/find-sessions.sh`、`scripts/wait-for-text.sh`）：
+固定输入为 [c-2a-samples-v1.json](../c-2a-samples-v1.json) 中的 S04–S09，取自 OpenClaw 仓库 `d79ab6195d8d0566b285008bcc30c01a6ce368e2`。**六个 SKILL.md 的 SHA-256 与样本清单完全一致**，且补齐了逐文件清单（S04/S05/S08/S09 目录下只有 `SKILL.md`；S06 另有 `references/templates.json`、`scripts/meme.mjs`；S07 另有 `scripts/find-sessions.sh`、`scripts/wait-for-text.sh`）：
 
 | 样本 | 路径 | 字节 | SHA-256（SKILL.md） |
 | --- | --- | --- | --- |
@@ -175,9 +175,9 @@ WARN nexa_skill_core: [nsc::security::permission_warning] Keyword 'curl' in step
 
 | 内容 | 位置 |
 | --- | --- |
-| SkVM 批次脚本 | [`code/skill-vm/skvm-batch01.sh`](../../../../code/skill-vm/skvm-batch01.sh) |
-| SkCC 批次脚本 | [`code/skill-vm/skcc-batch02.sh`](../../../../code/skill-vm/skcc-batch02.sh)、[`skcc-batch02b.sh`](../../../../code/skill-vm/skcc-batch02b.sh) |
-| 产物质量核对脚本 | [`code/skill-vm/skcc-verify-loss.sh`](../../../../code/skill-vm/skcc-verify-loss.sh) |
+| SkVM 批次脚本 | [`code/skill-vm/skvm-batch01.sh`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/skvm-batch01.sh) |
+| SkCC 批次脚本 | [`code/skill-vm/skcc-batch02.sh`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/skcc-batch02.sh)、`skcc-batch02b.sh`（历史引用；固定提交中未找到该脚本，见[归档说明](README.md)） |
+| 产物质量核对脚本 | [`code/skill-vm/skcc-verify-loss.sh`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/skcc-verify-loss.sh) |
 | 原始运行日志 | 本机 WSL `/home/dreaminsight/c2b/logs/`，三个文件 SHA-256 见下；日志未入库，脚本可重放 |
 
 | 日志 | 字节 | SHA-256 |

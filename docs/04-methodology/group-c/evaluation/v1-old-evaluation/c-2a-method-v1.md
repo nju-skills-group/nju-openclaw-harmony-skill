@@ -6,7 +6,7 @@
 
 ## 1. 执行顺序与填写位置
 
-从 [样本清单](c-2a-samples-v1.json) 选取固定版本的 Skill，确认本次测试范围，复制 [记录模板](c-2a-record-template.md)，填写公共信息与用例计划。建议先用 weather 试跑。
+从 [样本清单](../c-2a-samples-v1.json) 选取固定版本的 Skill，确认本次测试范围，复制 [记录模板](c-2a-record-template.md)，填写公共信息与用例计划。建议先用 weather 试跑。
 
 | 顺序 | 做什么 | 填哪里 |
 | --- | --- | --- |
@@ -22,7 +22,7 @@
 | 文档 | 用途 |
 | --- | --- |
 | [c-2a-method-v1.md](c-2a-method-v1.md) | 执行步骤、判定规则和指标 |
-| [c-2a-samples-v1.json](c-2a-samples-v1.json) | 9 个样本的来源、版本和哈希 |
+| [c-2a-samples-v1.json](../c-2a-samples-v1.json) | 9 个样本的来源、版本和哈希 |
 | [c-2a-cases-v1.md](c-2a-cases-v1.md) | 目标运行的 27 个基础用例，两端对照共用 |
 | [c-2a-record-template.md](c-2a-record-template.md) | 填写计划、实验结果和汇总 |
 | [coverage-evaluation-v1.md](coverage-evaluation-v1.md) | C-2 最终报告入口，后续整合方法与结果 |
@@ -32,8 +32,8 @@
 | 环境 | 准备内容 | 参考 |
 | --- | --- | --- |
 | SkVM | 在支持的电脑环境安装，记录实际版本；配置模型服务、密钥及目标运行框架，先做最小试跑，再处理固定版本的样本 | [官方 README](https://github.com/SJTU-IPADS/SkVM#quick-start) |
-| OpenClaw | 按手册部署并配置模型，确认能加载待测 Skill，准备原平台基线 | [部署指南](../../../03-environment/Group_A/openclaw_setup_v1.md)及[补充说明](../../../03-environment/Group_A/openclaw-setup-supplement.md) |
-| 鸿蒙 | 按手册安装 DevEco 和 SDK，准备设备或模拟器；由甲组确认 Skill 注册、入口、权限及回包，取得可复用工程和调用方法 | [环境手册](../../../03-environment/Group_A/harmony-setup.md)及[接入契约](../../Group_C2/harmony-skill-contract.md) |
+| OpenClaw | 按手册部署并配置模型，确认能加载待测 Skill，准备原平台基线 | [部署指南](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/docs/03-environment/Group_A/openclaw_setup_v1.md)及[补充说明](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/docs/03-environment/Group_A/openclaw-setup-supplement.md) |
+| 鸿蒙 | 按手册安装 DevEco 和 SDK，准备设备或模拟器；由甲组确认 Skill 注册、入口、权限及回包，取得可复用工程和调用方法 | [环境手册](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/docs/03-environment/Group_A/harmony-setup.md)及[接入契约](../../../Group_C2/harmony-skill-contract.md) |
 
 SkVM 官方操作入口如下，按实际安装版本核对参数；本项目尚未执行这些步骤：
 
@@ -144,4 +144,4 @@ JSON 中 source_url 是定位入口；ClawHub 页面可能变化，必须同时�
 | C-1/C-3 | 经核对的机制依据、IR 字段/目标绑定版本 | 暂用自然语言映射，不声称已有正式 IR 支持 |
 
 
-依据：[丙组计划](../plan.md)、[协作指南](../GUIDE.md)、[乙组 handoff](../../group-b/skill-survey/handoff.md)、[普查方法](../../group-b/skill-survey/methodology.md)、[精查记录](../../group-b/skill-survey/reviewed-skills.json)、[来源清单](../../group-b/skill-survey/source-manifest.json)、[鸿蒙契约](../../Group_C2/harmony-skill-contract.md)、[甲组环境记录](../../../03-environment/Group_A/harmony-setup.md)、[OpenClaw 源码地图](../../../02-research/openclaw-skill-lifecycle-source-map.md)。源码地图与普查使用不同 OpenClaw commit，实验应记录实际版本，不默认语义完全一致。
+依据：[丙组计划](../../plan.md)、[协作指南](../../GUIDE.md)、[乙组 handoff](../../../group-b/skill-survey/handoff.md)、[普查方法](../../../group-b/skill-survey/methodology.md)、[精查记录](../../../group-b/skill-survey/reviewed-skills.json)、[来源清单](../../../group-b/skill-survey/source-manifest.json)、[鸿蒙契约](../../../Group_C2/harmony-skill-contract.md)、[甲组环境记录](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/docs/03-environment/Group_A/harmony-setup.md)、[OpenClaw 源码地图](../../../../02-research/openclaw-skill-lifecycle-source-map.md)。源码地图与普查使用不同 OpenClaw commit，实验应记录实际版本，不默认语义完全一致。

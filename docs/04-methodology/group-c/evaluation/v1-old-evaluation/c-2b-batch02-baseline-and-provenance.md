@@ -1,7 +1,7 @@
 # C-2B 批次 02：样本溯源与原平台环境核验
 
 > 类型：取证批次（不产生用例执行结论）。执行日期 2026-10-31，执行位置 WSL2 Ubuntu 20.04。
-> 上游材料：[C-2A 方法协议](c-2a-method-v1.md) · [样本清单](c-2a-samples-v1.json) · [C-2B 批次 01](c-2b-toolchain-batch01.md)。
+> 上游材料：[C-2A 方法协议](c-2a-method-v1.md) · [样本清单](../c-2a-samples-v1.json) · [C-2B 批次 01](c-2b-toolchain-batch01.md)。
 > 本批结论一句话：**九个样本的原包与逐文件清单全部取得且校验通过，OpenClaw 原平台环境建成并核验；但两者都还没有产生"用例执行"证据。**
 
 ## 1. 起因：复核甲乙组与乙组交付后发现三条可用材料
@@ -10,10 +10,10 @@
 
 | 材料 | 出处 | 可用之处 |
 | --- | --- | --- |
-| ClawHub v1 API 调用式 | 乙组 [`tools/skill-survey/scripts/fetch_candidates.py`](../../../../tools/skill-survey/scripts/fetch_candidates.py) | 给出 `/api/v1/skills/<slug>`、`/versions/<version>`、`/file?path=…` 三个端点，并用 release inventory 的逐文件 `sha256` 做校验；可据此取得 S01–S03 原包 |
-| 逐文件清单与固定提交树 | 乙组 [`source-manifest.json`](../../group-b/skill-survey/source-manifest.json)（593 文件 `sha256`）、[`bundled-tree.json`](../../../../tools/skill-survey/data/bundled-tree.json)（`d79ab619…` 的 git tree，含 blob `sha1` 与字节数） | 对 S04–S09 做双源交叉校验，解除"仅核对 SKILL.md"的限制 |
-| OpenClaw 无密钥安装链路 | 甲组 [`openclaw_setup_v1.md`](../../../03-environment/Group_A/openclaw_setup_v1.md)（A1 孙冉） | 装 OpenClaw 与 Gateway 不需要密钥；只有 agent 推理需要 provider |
-| 鸿蒙侧实测字段与调用门槛 | 甲组 [`harmony-setup.md`](../../../03-environment/Group_A/harmony-setup.md)（A2 李朝阳） | `skillProfiles` 实际字段、`completeArkTSScriptInApp` 回包、"系统调用须真机 + 小艺平台"的判定 |
+| ClawHub v1 API 调用式 | 乙组 [`tools/skill-survey/scripts/fetch_candidates.py`](../../../../../tools/skill-survey/scripts/fetch_candidates.py) | 给出 `/api/v1/skills/<slug>`、`/versions/<version>`、`/file?path=…` 三个端点，并用 release inventory 的逐文件 `sha256` 做校验；可据此取得 S01–S03 原包 |
+| 逐文件清单与固定提交树 | 乙组 [`source-manifest.json`](../../../group-b/skill-survey/source-manifest.json)（593 文件 `sha256`）、[`bundled-tree.json`](../../../../../tools/skill-survey/data/bundled-tree.json)（`d79ab619…` 的 git tree，含 blob `sha1` 与字节数） | 对 S04–S09 做双源交叉校验，解除"仅核对 SKILL.md"的限制 |
+| OpenClaw 无密钥安装链路 | 甲组 [`openclaw_setup_v1.md`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/docs/03-environment/Group_A/openclaw_setup_v1.md)（A1 孙冉） | 装 OpenClaw 与 Gateway 不需要密钥；只有 agent 推理需要 provider |
+| 鸿蒙侧实测字段与调用门槛 | 甲组 [`harmony-setup.md`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/docs/03-environment/Group_A/harmony-setup.md)（A2 李朝阳） | `skillProfiles` 实际字段、`completeArkTSScriptInApp` 回包、"系统调用须真机 + 小艺平台"的判定 |
 
 **更正**：批次 01 与 C-2 报告第 5 节把 S01–S03 不可得归因于"clawhub.ai 无稳定下载入口"。实际原因是我当时用错了端点（`/api/skills/...`，返回 404），乙组脚本里已有正确端点，实测可用。这条已按 §2.1 修正。
 
@@ -46,8 +46,8 @@ S01 的包内清单（此前完全不可见）：`SKILL.md`、`README.md`、`REA
 取得载体：`openclaw@2026.10.9` 的 npm 包内含 `skills/`（50 个目录），以及运行时已安装包中的同名目录。校验三方一致：
 
 1. 我本地的 `SKILL.md` 与样本清单 `skill_md_sha256` 一致（批次 01 已完成）；
-2. 按 git 规则重算的 blob `sha1` 与 [`bundled-tree.json`](../../../../tools/skill-survey/data/bundled-tree.json) 中 `d79ab619…` 的记录一致，字节数亦一致；
-3. 逐文件 `sha256` 与乙组 [`source-manifest.json`](../../group-b/skill-survey/source-manifest.json) 的记录一致。
+2. 按 git 规则重算的 blob `sha1` 与 [`bundled-tree.json`](../../../../../tools/skill-survey/data/bundled-tree.json) 中 `d79ab619…` 的记录一致，字节数亦一致；
+3. 逐文件 `sha256` 与乙组 [`source-manifest.json`](../../../group-b/skill-survey/source-manifest.json) 的记录一致。
 
 | 文件 | 字节 | SHA-256 | git blob `sha1` 一致 | 乙组清单一致 |
 | --- | --- | --- | --- | --- |
@@ -147,9 +147,9 @@ S01 的包内清单（此前完全不可见）：`SKILL.md`、`README.md`、`REA
 
 | 内容 | 位置 |
 | --- | --- |
-| ClawHub 样本取得与校验 | [`code/skill-vm/fetch-samples-clawhub.py`](../../../../code/skill-vm/fetch-samples-clawhub.py) |
-| 包内容三方交叉校验 | [`code/skill-vm/verify-sample-package.py`](../../../../code/skill-vm/verify-sample-package.py) |
-| OpenClaw 环境与加载核验 | [`code/skill-vm/openclaw-baseline.sh`](../../../../code/skill-vm/openclaw-baseline.sh) |
+| ClawHub 样本取得与校验 | [`code/skill-vm/fetch-samples-clawhub.py`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/fetch-samples-clawhub.py) |
+| 包内容三方交叉校验 | [`code/skill-vm/verify-sample-package.py`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/verify-sample-package.py) |
+| OpenClaw 环境与加载核验 | [`code/skill-vm/openclaw-baseline.sh`](https://github.com/nju-skills-group/nju-openclaw-harmony-skill/blob/d2cede7926507d13aea25455c5a2338e9c7d457c/code/skill-vm/openclaw-baseline.sh) |
 | 原始输出 | 本机 WSL `~/c2b/logs/`，哈希见下；未入库（含第三方技能内容与路径信息） |
 
 | 文件 | 字节 | SHA-256 |
