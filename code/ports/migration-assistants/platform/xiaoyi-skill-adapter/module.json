@@ -1,0 +1,10 @@
+{
+  "version": "0.4.0",
+  "availableOn": [
+    "phone",
+    "tablet",
+    "pc",
+    "cloudSandbox",
+    "localSandbox"
+  ]
+}

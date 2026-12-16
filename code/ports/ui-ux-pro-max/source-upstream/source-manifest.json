@@ -1,0 +1,152 @@
+{
+  "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "commit": "b2a05eceeb45e3568bb9c60d1af699cdff6791bd",
+  "assembly": "canonical src scripts/data + upstream .claude SKILL + repository LICENSE; not a recovered historical ClawHub ZIP",
+  "files": [
+    {
+      "upstreamPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "path": "SKILL.md",
+      "expectedGitBlob": "e58d6187f3d2fa94927fccbdb06ea0314ac89b2c"
+    },
+    {
+      "upstreamPath": "LICENSE",
+      "path": "LICENSE",
+      "expectedGitBlob": "1e71cbf26660f31903807d099fe902c098fc7e4c"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/charts.csv",
+      "path": "data/charts.csv",
+      "expectedGitBlob": "8b99663166cba24ae28ef6f9e867229c4242a9ae"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/colors.csv",
+      "path": "data/colors.csv",
+      "expectedGitBlob": "d9fd0438bcf79b724a66c22aca5788455f76dae2"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/icons.csv",
+      "path": "data/icons.csv",
+      "expectedGitBlob": "a85e97f8418783953f86ab13de513e2a5261d1c6"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/stacks/react-native.csv",
+      "path": "data/stacks/react-native.csv",
+      "expectedGitBlob": "209e893c3b2441813add061270009d9b6fe3e512"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/stacks/react.csv",
+      "path": "data/stacks/react.csv",
+      "expectedGitBlob": "ff08ee203acc0ea69a2444c8420e5a80dd07a0e2"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/stacks/shadcn.csv",
+      "path": "data/stacks/shadcn.csv",
+      "expectedGitBlob": "fb86e8d1c135aa384df284f216c3db9c5187ae57"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/stacks/svelte.csv",
+      "path": "data/stacks/svelte.csv",
+      "expectedGitBlob": "1c6b4562d5d1c4ca98ad70959367ffcd68df5611"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/stacks/swiftui.csv",
+      "path": "data/stacks/swiftui.csv",
+      "expectedGitBlob": "e20f9f90e11d61b92ce39b05a672f2a660aa48ec"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/landing.csv",
+      "path": "data/landing.csv",
+      "expectedGitBlob": "b0e52d15347254f5acecd1781ca05f90e334da6f"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/products.csv",
+      "path": "data/products.csv",
+      "expectedGitBlob": "3f95afd9de2d205b12776b1581daa8ce5bb8318c"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/react-performance.csv",
+      "path": "data/react-performance.csv",
+      "expectedGitBlob": "671465f29ce8d1b12e1576ab81c7b610161f2f6d"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/stacks/astro.csv",
+      "path": "data/stacks/astro.csv",
+      "expectedGitBlob": "cacba81c96005b527b55bdb56e37d69bd616ca54"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/stacks/flutter.csv",
+      "path": "data/stacks/flutter.csv",
+      "expectedGitBlob": "2e32c6a29bf8e4ceeb61e92e33193adbe1219a75"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/stacks/html-tailwind.csv",
+      "path": "data/stacks/html-tailwind.csv",
+      "expectedGitBlob": "0efe300f3c0d0fd2de3e07c90b38c08b44b5bbeb"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/stacks/jetpack-compose.csv",
+      "path": "data/stacks/jetpack-compose.csv",
+      "expectedGitBlob": "971ff9e3074c9a1a414b1a7e69745f286291d3f6"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/stacks/nextjs.csv",
+      "path": "data/stacks/nextjs.csv",
+      "expectedGitBlob": "6e9bea577c8c9294113d741b3f8dd3e6b1770b1c"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/stacks/nuxt-ui.csv",
+      "path": "data/stacks/nuxt-ui.csv",
+      "expectedGitBlob": "7146e84836c504d4374a9b1cace3262b771a2956"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/stacks/nuxtjs.csv",
+      "path": "data/stacks/nuxtjs.csv",
+      "expectedGitBlob": "c275d0de8c6a06a06f8439be017af660fefe91bb"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/stacks/vue.csv",
+      "path": "data/stacks/vue.csv",
+      "expectedGitBlob": "77cb4b06fd179153ec5a8d11e2b35f8f79522183"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/styles.csv",
+      "path": "data/styles.csv",
+      "expectedGitBlob": "ab0152b95ce10b5d16bbaef6c9c5a31d126f02ca"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/typography.csv",
+      "path": "data/typography.csv",
+      "expectedGitBlob": "e70112102e615cc24688525aefed83ef547bded3"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/ui-reasoning.csv",
+      "path": "data/ui-reasoning.csv",
+      "expectedGitBlob": "4553ddd27f677afcdde3dfb07377f19eadc4a8f4"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/ux-guidelines.csv",
+      "path": "data/ux-guidelines.csv",
+      "expectedGitBlob": "e347aeda7401aac08879a7b11c3907782c7bcadb"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/data/web-interface.csv",
+      "path": "data/web-interface.csv",
+      "expectedGitBlob": "4713aadc133ff853263f5e598343e35b01c0c78e"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/scripts/core.py",
+      "path": "scripts/core.py",
+      "expectedGitBlob": "b7ba227be500c1b8e0ed04c610f48a85f5339e99"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/scripts/design_system.py",
+      "path": "scripts/design_system.py",
+      "expectedGitBlob": "209de207333b58bfe44368d380caa7fe5bf02129"
+    },
+    {
+      "upstreamPath": "src/ui-ux-pro-max/scripts/search.py",
+      "path": "scripts/search.py",
+      "expectedGitBlob": "0d8a9510f8221b2471ff66016e9cdf1edb0964c2"
+    }
+  ]
+}

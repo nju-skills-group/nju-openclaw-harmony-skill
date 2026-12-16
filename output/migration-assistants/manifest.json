@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "3.0",
+  "profile": "project-role-separated-v3",
+  "skills": [
+    {
+      "name": "skill-migration-diagnose",
+      "role": "read-only-diagnosis",
+      "entrypoint": "scripts/analyze_skill.py",
+      "operations": [
+        "inspect_package",
+        "probe_runtime"
+      ],
+      "version": "0.4.0",
+      "descriptionCharacters": 122,
+      "bodyLines": 97,
+      "declaredDevices": [
+        "phone",
+        "tablet",
+        "pc",
+        "cloudSandbox",
+        "localSandbox"
+      ],
+      "zip": "skill-migration-diagnose-0.4.0.zip",
+      "zipSha256": "d5df9260cb25d0879bb0f8f92f6c586b62bf511dcb733e727b99158bd732109b",
+      "files": {
+        "LICENSE": "f0fe1eb72ae737d1629a01c65fec6386f2f934be894c0470996b42c02cbfdd3c",
+        "SKILL.md": "37ae99f69c8f3b0bc615186054f0c8101c70fffb2ae0ead6a37ff73963b6a26a",
+        "module.json": "77e99d92d4c048ca16e884ff0149df276696bf7210b6bc0d13b66d09fabd882a",
+        "scripts/analyze_skill.py": "290c3123601f87aea73baa3e6dc74f70c7da0f898c4b35d8c1b1455ffdd26beb"
+      },
+      "localProfileCheck": "passed",
+      "officialPlatformValidation": "not-run",
+      "modelBehaviourTests": "not-run",
+      "systemXiaoyiDeviceTests": "not-run",
+      "marketPublication": "not-submitted"
+    },
+    {
+      "name": "xiaoyi-skill-adapter",
+      "role": "migration-and-packaging",
+      "entrypoint": "scripts/port_skill.py",
+      "operations": [
+        "adapt_local_imports",
+        "apply_model_usage_offline",
+        "build_candidate",
+        "diff_file",
+        "probe_runtime",
+        "put_file",
+        "read_file",
+        "remove_file",
+        "set_plan",
+        "start_migration",
+        "validate_candidate"
+      ],
+      "version": "0.4.0",
+      "descriptionCharacters": 118,
+      "bodyLines": 105,
+      "declaredDevices": [
+        "phone",
+        "tablet",
+        "pc",
+        "cloudSandbox",
+        "localSandbox"
+      ],
+      "zip": "xiaoyi-skill-adapter-0.4.0.zip",
+      "zipSha256": "2ba413142994e3df43ebc3210c345a854e080cd2b8e84c5b18439e5cae36e24e",
+      "files": {
+        "LICENSE": "f0fe1eb72ae737d1629a01c65fec6386f2f934be894c0470996b42c02cbfdd3c",
+        "SKILL.md": "b2d9064bf4b5dd9c67b40bc972a23e62f2bff4fe23d54828b51fbeb209760d20",
+        "assets/model-usage-offline.md": "bf393fdf263910c840af8a45fe93284a6c65a608b0c7069fd996f1ffc1926c3b",
+        "module.json": "77e99d92d4c048ca16e884ff0149df276696bf7210b6bc0d13b66d09fabd882a",
+        "references/porting-recipes.md": "5fd306c6260353a0ef66873b7a078d4954215b68d1b5b91927d6bd7f39617efe",
+        "scripts/port_skill.py": "195903c8db96cfa2335b740d55cc06c2fcb4b006fd519485cd22dee0602d709f"
+      },
+      "localProfileCheck": "passed",
+      "officialPlatformValidation": "not-run",
+      "modelBehaviourTests": "not-run",
+      "systemXiaoyiDeviceTests": "not-run",
+      "marketPublication": "not-submitted"
+    }
+  ]
+}

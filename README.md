@@ -1,5 +1,7 @@
 # OpenClaw Skill → HarmonyOS 大模型移植研究
 
+[期末交付：项目总报告、三组报告、汇报 PPT 与逐页讲稿](docs/final-2026/README.md)
+
 > 南京大学软件工程学习小组 · 研究项目仓库
 > 研究目标：将开源智能体框架 **OpenClaw** 的 Skill 体系移植 / 适配到 **HarmonyOS（鸿蒙）** 上的大模型（LLM）运行时，形成可复用、可推广的迁移方法。
 

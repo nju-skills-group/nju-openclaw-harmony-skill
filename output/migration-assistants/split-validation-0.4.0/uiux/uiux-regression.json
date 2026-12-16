@@ -1,0 +1,1796 @@
+{
+  "schemaVersion": "1.0",
+  "orchestrator": "Codex local model-directed edits plus actual packaged Skill helper calls",
+  "sourceCommit": "b2a05eceeb45e3568bb9c60d1af699cdff6791bd",
+  "sourceZipSha256": "174764dcdc5732e41b66c8d9c7408794aba356ef8b7d08117e3052eeafa68c35",
+  "sourceAssembly": "canonical src scripts/data + upstream .claude SKILL + repository LICENSE; not a recovered historical ClawHub ZIP",
+  "manualZipSha256": "a8da9c0c16802e8fd2cf14f5e2c2cc4e4d687ab914d1fd134a907c77e824cd29",
+  "candidate": {
+    "built": true,
+    "zip_path": "D:\\desk\\skill\\output\\migration-assistants\\split-validation-0.4.0\\uiux\\session-eab73c4fa86f4ca59577e4cf849ff654\\jobs\\migration-a40d22a979b44c12b59f98caab4cfd72\\output\\ui-ux-pro-max-rebuilt-0.1.1.zip",
+    "manifest_path": "D:\\desk\\skill\\output\\migration-assistants\\split-validation-0.4.0\\uiux\\session-eab73c4fa86f4ca59577e4cf849ff654\\jobs\\migration-a40d22a979b44c12b59f98caab4cfd72\\output\\manifest.json",
+    "companion_path": "D:\\desk\\skill\\output\\migration-assistants\\split-validation-0.4.0\\uiux\\session-eab73c4fa86f4ca59577e4cf849ff654\\jobs\\migration-a40d22a979b44c12b59f98caab4cfd72\\companion",
+    "sha256": "bd2afe1bd28c8b5a0c126c0d11e2ad70555ecec057933918c0fa789c75e0b3a7",
+    "targetExecution": "not-run"
+  },
+  "positiveComparisons": [
+    {
+      "id": "domain-style",
+      "mode": "package",
+      "args": {
+        "query": "minimalism dashboard",
+        "domain": "style"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "b1c34f2d4e19e1e9b8896522225733da60b33d363b5e1f9bdb43e91427b23b3b",
+      "failure": null
+    },
+    {
+      "id": "domain-style",
+      "mode": "scriptpath",
+      "args": {
+        "query": "minimalism dashboard",
+        "domain": "style"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "b1c34f2d4e19e1e9b8896522225733da60b33d363b5e1f9bdb43e91427b23b3b",
+      "failure": null
+    },
+    {
+      "id": "domain-style",
+      "mode": "file",
+      "args": {
+        "query": "minimalism dashboard",
+        "domain": "style"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "b1c34f2d4e19e1e9b8896522225733da60b33d363b5e1f9bdb43e91427b23b3b",
+      "failure": null
+    },
+    {
+      "id": "domain-color",
+      "mode": "package",
+      "args": {
+        "query": "healthcare",
+        "domain": "color"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "fe4396debee706d964e0da1664816b01cd81b8b5d9859f323ac311c458133181",
+      "failure": null
+    },
+    {
+      "id": "domain-color",
+      "mode": "scriptpath",
+      "args": {
+        "query": "healthcare",
+        "domain": "color"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "fe4396debee706d964e0da1664816b01cd81b8b5d9859f323ac311c458133181",
+      "failure": null
+    },
+    {
+      "id": "domain-color",
+      "mode": "file",
+      "args": {
+        "query": "healthcare",
+        "domain": "color"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "fe4396debee706d964e0da1664816b01cd81b8b5d9859f323ac311c458133181",
+      "failure": null
+    },
+    {
+      "id": "domain-chart",
+      "mode": "package",
+      "args": {
+        "query": "time series trend",
+        "domain": "chart"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "0f595400f80076d32ac27b14c55f1afe41681643cca1c7c3528720b1a0d4d898",
+      "failure": null
+    },
+    {
+      "id": "domain-chart",
+      "mode": "scriptpath",
+      "args": {
+        "query": "time series trend",
+        "domain": "chart"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "0f595400f80076d32ac27b14c55f1afe41681643cca1c7c3528720b1a0d4d898",
+      "failure": null
+    },
+    {
+      "id": "domain-chart",
+      "mode": "file",
+      "args": {
+        "query": "time series trend",
+        "domain": "chart"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "0f595400f80076d32ac27b14c55f1afe41681643cca1c7c3528720b1a0d4d898",
+      "failure": null
+    },
+    {
+      "id": "domain-landing",
+      "mode": "package",
+      "args": {
+        "query": "pricing conversion",
+        "domain": "landing"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "dbfe559ea4500b6a9af1aeb62c7ada081f8bbb0a53cc4092febc18c30ecfe6b8",
+      "failure": null
+    },
+    {
+      "id": "domain-landing",
+      "mode": "scriptpath",
+      "args": {
+        "query": "pricing conversion",
+        "domain": "landing"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "dbfe559ea4500b6a9af1aeb62c7ada081f8bbb0a53cc4092febc18c30ecfe6b8",
+      "failure": null
+    },
+    {
+      "id": "domain-landing",
+      "mode": "file",
+      "args": {
+        "query": "pricing conversion",
+        "domain": "landing"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "dbfe559ea4500b6a9af1aeb62c7ada081f8bbb0a53cc4092febc18c30ecfe6b8",
+      "failure": null
+    },
+    {
+      "id": "domain-product",
+      "mode": "package",
+      "args": {
+        "query": "SaaS analytics",
+        "domain": "product"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "7912b38abbadf401c34c68a7e4ac551eec298ac1f097cf22bb0ad424d51ad9ba",
+      "failure": null
+    },
+    {
+      "id": "domain-product",
+      "mode": "scriptpath",
+      "args": {
+        "query": "SaaS analytics",
+        "domain": "product"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "7912b38abbadf401c34c68a7e4ac551eec298ac1f097cf22bb0ad424d51ad9ba",
+      "failure": null
+    },
+    {
+      "id": "domain-product",
+      "mode": "file",
+      "args": {
+        "query": "SaaS analytics",
+        "domain": "product"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "7912b38abbadf401c34c68a7e4ac551eec298ac1f097cf22bb0ad424d51ad9ba",
+      "failure": null
+    },
+    {
+      "id": "domain-ux",
+      "mode": "package",
+      "args": {
+        "query": "keyboard accessibility",
+        "domain": "ux"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "f3ba256dc45f7be18b522135df138d9010b877a6a18af380b14d9ffcdd6e0f67",
+      "failure": null
+    },
+    {
+      "id": "domain-ux",
+      "mode": "scriptpath",
+      "args": {
+        "query": "keyboard accessibility",
+        "domain": "ux"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "f3ba256dc45f7be18b522135df138d9010b877a6a18af380b14d9ffcdd6e0f67",
+      "failure": null
+    },
+    {
+      "id": "domain-ux",
+      "mode": "file",
+      "args": {
+        "query": "keyboard accessibility",
+        "domain": "ux"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "f3ba256dc45f7be18b522135df138d9010b877a6a18af380b14d9ffcdd6e0f67",
+      "failure": null
+    },
+    {
+      "id": "domain-typography",
+      "mode": "package",
+      "args": {
+        "query": "professional clean",
+        "domain": "typography"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "a33054aa2cebd4d5a9d31eb60bc302706d6693ae513b4d2ae0fb37c4cda1bc42",
+      "failure": null
+    },
+    {
+      "id": "domain-typography",
+      "mode": "scriptpath",
+      "args": {
+        "query": "professional clean",
+        "domain": "typography"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "a33054aa2cebd4d5a9d31eb60bc302706d6693ae513b4d2ae0fb37c4cda1bc42",
+      "failure": null
+    },
+    {
+      "id": "domain-typography",
+      "mode": "file",
+      "args": {
+        "query": "professional clean",
+        "domain": "typography"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "a33054aa2cebd4d5a9d31eb60bc302706d6693ae513b4d2ae0fb37c4cda1bc42",
+      "failure": null
+    },
+    {
+      "id": "domain-icons",
+      "mode": "package",
+      "args": {
+        "query": "navigation arrow",
+        "domain": "icons"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "d03acbd79689eb6246778863b188e08029250efe31dfb162cb1c4bb8066f0745",
+      "failure": null
+    },
+    {
+      "id": "domain-icons",
+      "mode": "scriptpath",
+      "args": {
+        "query": "navigation arrow",
+        "domain": "icons"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "d03acbd79689eb6246778863b188e08029250efe31dfb162cb1c4bb8066f0745",
+      "failure": null
+    },
+    {
+      "id": "domain-icons",
+      "mode": "file",
+      "args": {
+        "query": "navigation arrow",
+        "domain": "icons"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "d03acbd79689eb6246778863b188e08029250efe31dfb162cb1c4bb8066f0745",
+      "failure": null
+    },
+    {
+      "id": "domain-react",
+      "mode": "package",
+      "args": {
+        "query": "rerender memo",
+        "domain": "react"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "510c015b5883ea9596a490b012dac4ff5b1e4a80c2f297d6756a81f77ade7a49",
+      "failure": null
+    },
+    {
+      "id": "domain-react",
+      "mode": "scriptpath",
+      "args": {
+        "query": "rerender memo",
+        "domain": "react"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "510c015b5883ea9596a490b012dac4ff5b1e4a80c2f297d6756a81f77ade7a49",
+      "failure": null
+    },
+    {
+      "id": "domain-react",
+      "mode": "file",
+      "args": {
+        "query": "rerender memo",
+        "domain": "react"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "510c015b5883ea9596a490b012dac4ff5b1e4a80c2f297d6756a81f77ade7a49",
+      "failure": null
+    },
+    {
+      "id": "domain-web",
+      "mode": "package",
+      "args": {
+        "query": "form focus",
+        "domain": "web"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "f0d6fde0a08753c40a1712f54887de9e8226797c2ac628eedf3cf4479732df99",
+      "failure": null
+    },
+    {
+      "id": "domain-web",
+      "mode": "scriptpath",
+      "args": {
+        "query": "form focus",
+        "domain": "web"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "f0d6fde0a08753c40a1712f54887de9e8226797c2ac628eedf3cf4479732df99",
+      "failure": null
+    },
+    {
+      "id": "domain-web",
+      "mode": "file",
+      "args": {
+        "query": "form focus",
+        "domain": "web"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "f0d6fde0a08753c40a1712f54887de9e8226797c2ac628eedf3cf4479732df99",
+      "failure": null
+    },
+    {
+      "id": "stack-html-tailwind",
+      "mode": "package",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "html-tailwind"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "fbf4389e9bf4251fb414e02b80a049194d3bd5c01d6a433c79bd32cfb9d409d8",
+      "failure": null
+    },
+    {
+      "id": "stack-html-tailwind",
+      "mode": "scriptpath",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "html-tailwind"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "fbf4389e9bf4251fb414e02b80a049194d3bd5c01d6a433c79bd32cfb9d409d8",
+      "failure": null
+    },
+    {
+      "id": "stack-html-tailwind",
+      "mode": "file",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "html-tailwind"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "fbf4389e9bf4251fb414e02b80a049194d3bd5c01d6a433c79bd32cfb9d409d8",
+      "failure": null
+    },
+    {
+      "id": "stack-react",
+      "mode": "package",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "react"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "e10d05559eda26e2369f5286d303c46c2e2790f8d5cdd6b723dfb7ea05df6e89",
+      "failure": null
+    },
+    {
+      "id": "stack-react",
+      "mode": "scriptpath",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "react"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "e10d05559eda26e2369f5286d303c46c2e2790f8d5cdd6b723dfb7ea05df6e89",
+      "failure": null
+    },
+    {
+      "id": "stack-react",
+      "mode": "file",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "react"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "e10d05559eda26e2369f5286d303c46c2e2790f8d5cdd6b723dfb7ea05df6e89",
+      "failure": null
+    },
+    {
+      "id": "stack-nextjs",
+      "mode": "package",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "nextjs"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "7a9cf4a23319c480d8c571549ac582b9a730e254fae3863846ac9e341dc89839",
+      "failure": null
+    },
+    {
+      "id": "stack-nextjs",
+      "mode": "scriptpath",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "nextjs"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "7a9cf4a23319c480d8c571549ac582b9a730e254fae3863846ac9e341dc89839",
+      "failure": null
+    },
+    {
+      "id": "stack-nextjs",
+      "mode": "file",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "nextjs"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "7a9cf4a23319c480d8c571549ac582b9a730e254fae3863846ac9e341dc89839",
+      "failure": null
+    },
+    {
+      "id": "stack-astro",
+      "mode": "package",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "astro"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "a3eaabe595405b75be15085ae0548075bb1ed3fbdf9779648d7053215e246207",
+      "failure": null
+    },
+    {
+      "id": "stack-astro",
+      "mode": "scriptpath",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "astro"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "a3eaabe595405b75be15085ae0548075bb1ed3fbdf9779648d7053215e246207",
+      "failure": null
+    },
+    {
+      "id": "stack-astro",
+      "mode": "file",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "astro"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "a3eaabe595405b75be15085ae0548075bb1ed3fbdf9779648d7053215e246207",
+      "failure": null
+    },
+    {
+      "id": "stack-vue",
+      "mode": "package",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "vue"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "ca4013b3bf38959e5bd8f87f3ee77cd8e1aa38bbb904dcea2071607558784edc",
+      "failure": null
+    },
+    {
+      "id": "stack-vue",
+      "mode": "scriptpath",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "vue"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "ca4013b3bf38959e5bd8f87f3ee77cd8e1aa38bbb904dcea2071607558784edc",
+      "failure": null
+    },
+    {
+      "id": "stack-vue",
+      "mode": "file",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "vue"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "ca4013b3bf38959e5bd8f87f3ee77cd8e1aa38bbb904dcea2071607558784edc",
+      "failure": null
+    },
+    {
+      "id": "stack-nuxtjs",
+      "mode": "package",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "nuxtjs"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "f009132da7add48e2bfc432a879b488be68dbaac6e5482538c9f507c0dd55258",
+      "failure": null
+    },
+    {
+      "id": "stack-nuxtjs",
+      "mode": "scriptpath",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "nuxtjs"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "f009132da7add48e2bfc432a879b488be68dbaac6e5482538c9f507c0dd55258",
+      "failure": null
+    },
+    {
+      "id": "stack-nuxtjs",
+      "mode": "file",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "nuxtjs"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "f009132da7add48e2bfc432a879b488be68dbaac6e5482538c9f507c0dd55258",
+      "failure": null
+    },
+    {
+      "id": "stack-nuxt-ui",
+      "mode": "package",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "nuxt-ui"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "84dc3998ba8679643cd4514e0e8bc40bd0ebdb368627ee3d2ecadb23d1ff3d70",
+      "failure": null
+    },
+    {
+      "id": "stack-nuxt-ui",
+      "mode": "scriptpath",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "nuxt-ui"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "84dc3998ba8679643cd4514e0e8bc40bd0ebdb368627ee3d2ecadb23d1ff3d70",
+      "failure": null
+    },
+    {
+      "id": "stack-nuxt-ui",
+      "mode": "file",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "nuxt-ui"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "84dc3998ba8679643cd4514e0e8bc40bd0ebdb368627ee3d2ecadb23d1ff3d70",
+      "failure": null
+    },
+    {
+      "id": "stack-svelte",
+      "mode": "package",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "svelte"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "d1ff8aed87971f1a9888a732a9e40b8234f1fdb48fe1f8ae5c6f3633dbe59b7b",
+      "failure": null
+    },
+    {
+      "id": "stack-svelte",
+      "mode": "scriptpath",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "svelte"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "d1ff8aed87971f1a9888a732a9e40b8234f1fdb48fe1f8ae5c6f3633dbe59b7b",
+      "failure": null
+    },
+    {
+      "id": "stack-svelte",
+      "mode": "file",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "svelte"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "d1ff8aed87971f1a9888a732a9e40b8234f1fdb48fe1f8ae5c6f3633dbe59b7b",
+      "failure": null
+    },
+    {
+      "id": "stack-swiftui",
+      "mode": "package",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "swiftui"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "54192b6d52c87ff8dbb204c4841494015aebbf1e3ba91d09bc8594b69bc5cba6",
+      "failure": null
+    },
+    {
+      "id": "stack-swiftui",
+      "mode": "scriptpath",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "swiftui"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "54192b6d52c87ff8dbb204c4841494015aebbf1e3ba91d09bc8594b69bc5cba6",
+      "failure": null
+    },
+    {
+      "id": "stack-swiftui",
+      "mode": "file",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "swiftui"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "54192b6d52c87ff8dbb204c4841494015aebbf1e3ba91d09bc8594b69bc5cba6",
+      "failure": null
+    },
+    {
+      "id": "stack-react-native",
+      "mode": "package",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "react-native"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "14e5d009673add10fcc3cd8e942f679f560d34810efe6e077f718f4f8b537229",
+      "failure": null
+    },
+    {
+      "id": "stack-react-native",
+      "mode": "scriptpath",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "react-native"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "14e5d009673add10fcc3cd8e942f679f560d34810efe6e077f718f4f8b537229",
+      "failure": null
+    },
+    {
+      "id": "stack-react-native",
+      "mode": "file",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "react-native"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "14e5d009673add10fcc3cd8e942f679f560d34810efe6e077f718f4f8b537229",
+      "failure": null
+    },
+    {
+      "id": "stack-flutter",
+      "mode": "package",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "flutter"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "feac4dcf303df4049c70f218ba55e0e4355a0a2ca9b726c148fba900347d3756",
+      "failure": null
+    },
+    {
+      "id": "stack-flutter",
+      "mode": "scriptpath",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "flutter"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "feac4dcf303df4049c70f218ba55e0e4355a0a2ca9b726c148fba900347d3756",
+      "failure": null
+    },
+    {
+      "id": "stack-flutter",
+      "mode": "file",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "flutter"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "feac4dcf303df4049c70f218ba55e0e4355a0a2ca9b726c148fba900347d3756",
+      "failure": null
+    },
+    {
+      "id": "stack-shadcn",
+      "mode": "package",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "shadcn"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "5700936d75257ed6b46132c2e709a94a3246f4064ddb935f11c4d44e98b6fe49",
+      "failure": null
+    },
+    {
+      "id": "stack-shadcn",
+      "mode": "scriptpath",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "shadcn"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "5700936d75257ed6b46132c2e709a94a3246f4064ddb935f11c4d44e98b6fe49",
+      "failure": null
+    },
+    {
+      "id": "stack-shadcn",
+      "mode": "file",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "shadcn"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "5700936d75257ed6b46132c2e709a94a3246f4064ddb935f11c4d44e98b6fe49",
+      "failure": null
+    },
+    {
+      "id": "stack-jetpack-compose",
+      "mode": "package",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "jetpack-compose"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "3dd8ed292082571a23c783cca37c841daf08eb8a5cf68a5118e92339e70035aa",
+      "failure": null
+    },
+    {
+      "id": "stack-jetpack-compose",
+      "mode": "scriptpath",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "jetpack-compose"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "3dd8ed292082571a23c783cca37c841daf08eb8a5cf68a5118e92339e70035aa",
+      "failure": null
+    },
+    {
+      "id": "stack-jetpack-compose",
+      "mode": "file",
+      "args": {
+        "query": "responsive accessibility state",
+        "stack": "jetpack-compose"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "3dd8ed292082571a23c783cca37c841daf08eb8a5cf68a5118e92339e70035aa",
+      "failure": null
+    },
+    {
+      "id": "auto-1",
+      "mode": "package",
+      "args": {
+        "query": "SaaS dashboard"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "2c22af38550498ee92cd529d96b87c21dadf3e80f9aca3ac0aaafa9a78ae21d8",
+      "failure": null
+    },
+    {
+      "id": "auto-1",
+      "mode": "scriptpath",
+      "args": {
+        "query": "SaaS dashboard"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "2c22af38550498ee92cd529d96b87c21dadf3e80f9aca3ac0aaafa9a78ae21d8",
+      "failure": null
+    },
+    {
+      "id": "auto-1",
+      "mode": "file",
+      "args": {
+        "query": "SaaS dashboard"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "2c22af38550498ee92cd529d96b87c21dadf3e80f9aca3ac0aaafa9a78ae21d8",
+      "failure": null
+    },
+    {
+      "id": "auto-2",
+      "mode": "package",
+      "args": {
+        "query": "keyboard focus"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "0f18abcee9894f304418e7acb00c07b57dee65176d63119b592abbf1d8c7effd",
+      "failure": null
+    },
+    {
+      "id": "auto-2",
+      "mode": "scriptpath",
+      "args": {
+        "query": "keyboard focus"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "0f18abcee9894f304418e7acb00c07b57dee65176d63119b592abbf1d8c7effd",
+      "failure": null
+    },
+    {
+      "id": "auto-2",
+      "mode": "file",
+      "args": {
+        "query": "keyboard focus"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "0f18abcee9894f304418e7acb00c07b57dee65176d63119b592abbf1d8c7effd",
+      "failure": null
+    },
+    {
+      "id": "auto-3",
+      "mode": "package",
+      "args": {
+        "query": "课程作业看板"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "b2557c4e83537dca59356d56bbd7a12f2dfc9da3822a9181e2a2da041038cbb4",
+      "failure": null
+    },
+    {
+      "id": "auto-3",
+      "mode": "scriptpath",
+      "args": {
+        "query": "课程作业看板"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "b2557c4e83537dca59356d56bbd7a12f2dfc9da3822a9181e2a2da041038cbb4",
+      "failure": null
+    },
+    {
+      "id": "auto-3",
+      "mode": "file",
+      "args": {
+        "query": "课程作业看板"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "b2557c4e83537dca59356d56bbd7a12f2dfc9da3822a9181e2a2da041038cbb4",
+      "failure": null
+    },
+    {
+      "id": "design-1",
+      "mode": "package",
+      "args": {
+        "query": "SaaS analytics dashboard",
+        "project_name": "Course Board"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "5d714d4b23248ec0552b938ea5808e0ed1f4a0f842ccba6859798d34a8b33bbd",
+      "failure": null
+    },
+    {
+      "id": "design-1",
+      "mode": "scriptpath",
+      "args": {
+        "query": "SaaS analytics dashboard",
+        "project_name": "Course Board"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "5d714d4b23248ec0552b938ea5808e0ed1f4a0f842ccba6859798d34a8b33bbd",
+      "failure": null
+    },
+    {
+      "id": "design-1",
+      "mode": "file",
+      "args": {
+        "query": "SaaS analytics dashboard",
+        "project_name": "Course Board"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "5d714d4b23248ec0552b938ea5808e0ed1f4a0f842ccba6859798d34a8b33bbd",
+      "failure": null
+    },
+    {
+      "id": "design-2",
+      "mode": "package",
+      "args": {
+        "query": "SaaS analytics dashboard",
+        "project_name": "Course Board",
+        "output_format": "ascii"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "114b3ab48543ee67e9afa34ef45d757ec3c2ae771dfa072fd5d813e6eaf35809",
+      "failure": null
+    },
+    {
+      "id": "design-2",
+      "mode": "scriptpath",
+      "args": {
+        "query": "SaaS analytics dashboard",
+        "project_name": "Course Board",
+        "output_format": "ascii"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "114b3ab48543ee67e9afa34ef45d757ec3c2ae771dfa072fd5d813e6eaf35809",
+      "failure": null
+    },
+    {
+      "id": "design-2",
+      "mode": "file",
+      "args": {
+        "query": "SaaS analytics dashboard",
+        "project_name": "Course Board",
+        "output_format": "ascii"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "114b3ab48543ee67e9afa34ef45d757ec3c2ae771dfa072fd5d813e6eaf35809",
+      "failure": null
+    },
+    {
+      "id": "design-3",
+      "mode": "package",
+      "args": {
+        "query": "healthcare clinic",
+        "project_name": "Clinic"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "8d8d50bdfdc2ce48c12cd0a770ea64350c5186a937634435fd4d1a5817cb66c4",
+      "failure": null
+    },
+    {
+      "id": "design-3",
+      "mode": "scriptpath",
+      "args": {
+        "query": "healthcare clinic",
+        "project_name": "Clinic"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "8d8d50bdfdc2ce48c12cd0a770ea64350c5186a937634435fd4d1a5817cb66c4",
+      "failure": null
+    },
+    {
+      "id": "design-3",
+      "mode": "file",
+      "args": {
+        "query": "healthcare clinic",
+        "project_name": "Clinic"
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "8d8d50bdfdc2ce48c12cd0a770ea64350c5186a937634435fd4d1a5817cb66c4",
+      "failure": null
+    },
+    {
+      "id": "design-4",
+      "mode": "package",
+      "args": {
+        "query": "education course dashboard",
+        "project_name": "Course Board",
+        "export": true
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "f9b5e1b76479f5100c11910bee038d539b0c2d332a7453b8da0b37fce644394c",
+      "failure": null
+    },
+    {
+      "id": "design-4",
+      "mode": "scriptpath",
+      "args": {
+        "query": "education course dashboard",
+        "project_name": "Course Board",
+        "export": true
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "f9b5e1b76479f5100c11910bee038d539b0c2d332a7453b8da0b37fce644394c",
+      "failure": null
+    },
+    {
+      "id": "design-4",
+      "mode": "file",
+      "args": {
+        "query": "education course dashboard",
+        "project_name": "Course Board",
+        "export": true
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "f9b5e1b76479f5100c11910bee038d539b0c2d332a7453b8da0b37fce644394c",
+      "failure": null
+    },
+    {
+      "id": "design-5",
+      "mode": "package",
+      "args": {
+        "query": "SaaS analytics dashboard",
+        "project_name": "Course Board",
+        "page": "overview",
+        "export": true
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "11517367276857ad229be156091d6c645fe0d16435e7876c86e3ac3e48ce5eb8",
+      "failure": null
+    },
+    {
+      "id": "design-5",
+      "mode": "scriptpath",
+      "args": {
+        "query": "SaaS analytics dashboard",
+        "project_name": "Course Board",
+        "page": "overview",
+        "export": true
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "11517367276857ad229be156091d6c645fe0d16435e7876c86e3ac3e48ce5eb8",
+      "failure": null
+    },
+    {
+      "id": "design-5",
+      "mode": "file",
+      "args": {
+        "query": "SaaS analytics dashboard",
+        "project_name": "Course Board",
+        "page": "overview",
+        "export": true
+      },
+      "sourcePassed": true,
+      "manualPassed": true,
+      "candidatePassed": true,
+      "equal": true,
+      "resultSha256": "11517367276857ad229be156091d6c645fe0d16435e7876c86e3ac3e48ce5eb8",
+      "failure": null
+    }
+  ],
+  "negativeCases": [
+    {
+      "id": "empty-query",
+      "passed": true,
+      "actual": {
+        "ok": false,
+        "errorType": "ValueError",
+        "error": "query must be non-empty text",
+        "processExit": 1
+      }
+    },
+    {
+      "id": "non-text-query",
+      "passed": true,
+      "actual": {
+        "ok": false,
+        "errorType": "ValueError",
+        "error": "query must be non-empty text",
+        "processExit": 1
+      }
+    },
+    {
+      "id": "unknown-domain",
+      "passed": true,
+      "actual": {
+        "ok": false,
+        "errorType": "ValueError",
+        "error": "unknown domain",
+        "processExit": 1
+      }
+    },
+    {
+      "id": "unknown-stack",
+      "passed": true,
+      "actual": {
+        "ok": false,
+        "errorType": "ValueError",
+        "error": "unknown stack",
+        "processExit": 1
+      }
+    },
+    {
+      "id": "both-selectors",
+      "passed": true,
+      "actual": {
+        "ok": false,
+        "errorType": "ValueError",
+        "error": "choose domain or stack",
+        "processExit": 1
+      }
+    },
+    {
+      "id": "zero-count",
+      "passed": true,
+      "actual": {
+        "ok": false,
+        "errorType": "ValueError",
+        "error": "max_results must be a positive integer",
+        "processExit": 1
+      }
+    },
+    {
+      "id": "bool-count",
+      "passed": true,
+      "actual": {
+        "ok": false,
+        "errorType": "ValueError",
+        "error": "max_results must be a positive integer",
+        "processExit": 1
+      }
+    },
+    {
+      "id": "string-export",
+      "passed": true,
+      "actual": {
+        "ok": false,
+        "errorType": "ValueError",
+        "error": "export must be boolean",
+        "processExit": 1
+      }
+    },
+    {
+      "id": "bad-format",
+      "passed": true,
+      "actual": {
+        "ok": false,
+        "errorType": "ValueError",
+        "error": "unknown output format",
+        "processExit": 1
+      }
+    },
+    {
+      "id": "numeric-page",
+      "passed": true,
+      "actual": {
+        "ok": false,
+        "errorType": "ValueError",
+        "error": "page must be non-empty text",
+        "processExit": 1
+      }
+    },
+    {
+      "id": "empty-page",
+      "passed": true,
+      "actual": {
+        "ok": false,
+        "errorType": "ValueError",
+        "error": "page must be non-empty text",
+        "processExit": 1
+      }
+    },
+    {
+      "id": "invalid-project",
+      "passed": true,
+      "actual": {
+        "ok": false,
+        "errorType": "ValueError",
+        "error": "project_name must be non-empty text",
+        "processExit": 1
+      }
+    }
+  ],
+  "preservedSourceFiles": [
+    {
+      "path": "data/charts.csv",
+      "same": true
+    },
+    {
+      "path": "data/colors.csv",
+      "same": true
+    },
+    {
+      "path": "data/icons.csv",
+      "same": true
+    },
+    {
+      "path": "data/landing.csv",
+      "same": true
+    },
+    {
+      "path": "data/products.csv",
+      "same": true
+    },
+    {
+      "path": "data/react-performance.csv",
+      "same": true
+    },
+    {
+      "path": "data/stacks/astro.csv",
+      "same": true
+    },
+    {
+      "path": "data/stacks/flutter.csv",
+      "same": true
+    },
+    {
+      "path": "data/stacks/html-tailwind.csv",
+      "same": true
+    },
+    {
+      "path": "data/stacks/jetpack-compose.csv",
+      "same": true
+    },
+    {
+      "path": "data/stacks/nextjs.csv",
+      "same": true
+    },
+    {
+      "path": "data/stacks/nuxt-ui.csv",
+      "same": true
+    },
+    {
+      "path": "data/stacks/nuxtjs.csv",
+      "same": true
+    },
+    {
+      "path": "data/stacks/react-native.csv",
+      "same": true
+    },
+    {
+      "path": "data/stacks/react.csv",
+      "same": true
+    },
+    {
+      "path": "data/stacks/shadcn.csv",
+      "same": true
+    },
+    {
+      "path": "data/stacks/svelte.csv",
+      "same": true
+    },
+    {
+      "path": "data/stacks/swiftui.csv",
+      "same": true
+    },
+    {
+      "path": "data/stacks/vue.csv",
+      "same": true
+    },
+    {
+      "path": "data/styles.csv",
+      "same": true
+    },
+    {
+      "path": "data/typography.csv",
+      "same": true
+    },
+    {
+      "path": "data/ui-reasoning.csv",
+      "same": true
+    },
+    {
+      "path": "data/ux-guidelines.csv",
+      "same": true
+    },
+    {
+      "path": "data/web-interface.csv",
+      "same": true
+    },
+    {
+      "path": "LICENSE",
+      "same": true
+    },
+    {
+      "path": "scripts/core.py",
+      "same": true
+    }
+  ],
+  "localExportFileRoundtrip": [
+    {
+      "path": "D:\\desk\\skill\\output\\migration-assistants\\split-validation-0.4.0\\uiux\\session-eab73c4fa86f4ca59577e4cf849ff654\\delivered\\design-system\\MASTER.md",
+      "sha256": "c4221be7bf95aac6f95f22ee50ca176a6c3e25fc029bb4d8e42f8c9b9a522f67",
+      "roundtrip": true
+    },
+    {
+      "path": "D:\\desk\\skill\\output\\migration-assistants\\split-validation-0.4.0\\uiux\\session-eab73c4fa86f4ca59577e4cf849ff654\\delivered\\design-system\\pages\\overview.md",
+      "sha256": "bb945572d7c1e09c57d9cdb1df54c42d01a0e0c025d3c136cb603b17de8cf1f1",
+      "roundtrip": true
+    }
+  ],
+  "originalCliComparisons": [
+    {
+      "id": "domain-json",
+      "passed": true,
+      "stdoutSha256": "73839d278e0430fd5de752804805c56562b0aed6bfa935e15a9ed23cf613ca1e"
+    },
+    {
+      "id": "stack-json",
+      "passed": true,
+      "stdoutSha256": "79a8e7d0535218a6030a9ff591deb2af4f8ae2f19e3e6ff872433efd8c61a7fa"
+    },
+    {
+      "id": "design-markdown",
+      "passed": true,
+      "stdoutSha256": "c95b04fb53fb85bd14d677c237c3a90359b0f608342f60d4072cfe13a232a9e0"
+    }
+  ],
+  "missingResourceCheck": {
+    "validatorBlocked": true,
+    "runtimeRejected": true,
+    "validator": {
+      "passed": false,
+      "errors": [
+        "preserve declared source resource unchanged: data/ui-reasoning.csv"
+      ],
+      "warnings": [
+        "target capability unverified: Python execution from system Xiaoyi"
+      ],
+      "changes": [
+        {
+          "path": "SKILL.md",
+          "sourceSha256": "b3ab45c714a7222dbf41bff153fc0570640e356ba272417d396da950a7863a78",
+          "candidateSha256": "298416c084ea414631c9bf48a3a307657625079c3d4950d3ecdd7c736afcb9e6"
+        },
+        {
+          "path": "data/ui-reasoning.csv",
+          "sourceSha256": "58fc52fff69f62709f8c7dd460de6f6693699ea820f24287f3301a427c2b554e",
+          "candidateSha256": null
+        },
+        {
+          "path": "module.json",
+          "sourceSha256": null,
+          "candidateSha256": "8b87368a758b8af5743d1e1b5d1b30d57a32094cbe9b6205f275ecb06270afb7"
+        },
+        {
+          "path": "scripts/__init__.py",
+          "sourceSha256": null,
+          "candidateSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "scripts/design_system.py",
+          "sourceSha256": "4da1d341f3c7749df51b51db4a543a48a427c3c746eb0e9882a1ab86acf3bb54",
+          "candidateSha256": "57a7c8b60b64441c02c17fe0f60a200e9302c69fff50adbec924c6a10d56e663"
+        },
+        {
+          "path": "scripts/search.py",
+          "sourceSha256": "6eec556c23a38a7fdae4a337be6cbdc1908b5f622845ae6a8a4eebdf9b6e869e",
+          "candidateSha256": "5ea171bd1bc17409b2b8cc226124fc144ea0cc842ba4241eab2bf7f889924743"
+        },
+        {
+          "path": "scripts/xiaoyi.py",
+          "sourceSha256": null,
+          "candidateSha256": "33a364e9a6237c5bdffd02fc4d6b7fef031691850a6552c76f6720c91e9f9079"
+        }
+      ],
+      "checks": [
+        "portable paths",
+        "file limits",
+        "simple metadata scalars",
+        "module JSON",
+        "Python AST syntax",
+        "upstream license bytes",
+        "declared resource preservation",
+        "declared implementation blockers"
+      ],
+      "notChecked": [
+        "full YAML Schema",
+        "resource reachability",
+        "semantic equivalence",
+        "runtime and dependency availability",
+        "system Xiaoyi routing",
+        "market review"
+      ],
+      "version": "0.1.1"
+    },
+    "runtime": {
+      "ok": false,
+      "errorType": "FileNotFoundError",
+      "error": "Required skill data is missing: ui-reasoning.csv",
+      "processExit": 1
+    }
+  },
+  "rebuildIdenticalAfterRestore": true,
+  "initialSmoke": [
+    {
+      "case": "domain-style",
+      "mode": "package",
+      "ok": true,
+      "result": {
+        "count": 3,
+        "domain": "style",
+        "file": "styles.csv",
+        "query": "minimalism dashboard",
+        "results": [
+          {
+            "AI Prompt Keywords": "Design with exaggerated minimalism. Use: oversized typography (clamp 3rem-12rem), extreme negative space, black/white primary, single accent color only, bold statements, minimal elements, dramatic contrast.",
+            "Accessibility": "✓ WCAG AA",
+            "Best For": "Fashion, architecture, portfolios, agency landing pages, luxury brands, editorial",
+            "CSS/Technical Keywords": "font-size: clamp(3rem, 10vw, 12rem), font-weight: 900, letter-spacing: -0.05em, color: #000 or #FFF, padding: 8rem+, single accent, no decorations",
+            "Complexity": "Low",
+            "Design System Variables": "--type-giant: clamp(3rem, 10vw, 12rem), --type-weight: 900, --spacing-huge: 8rem, --color-primary: #000000, --color-bg: #FFFFFF, --accent: single color only",
+            "Effects & Animation": "font-size: clamp(3rem 10vw 12rem), font-weight: 900, letter-spacing: -0.05em, massive whitespace",
+            "Framework Compatibility": "Tailwind 10/10, Typography.js 10/10",
+            "Implementation Checklist": "☐ Typography oversized, ☐ White space extreme, ☐ Black/white dominant, ☐ Single accent only, ☐ Elements minimal, ☐ Statement clear",
+            "Keywords": "Bold minimalism, oversized typography, high contrast, negative space, loud minimal, statement design",
+            "Performance": "⚡ Excellent",
+            "Primary Colors": "#000000 (Black), #FFFFFF (White), single vibrant accent only",
+            "Style Category": "Exaggerated Minimalism",
+            "Type": "General"
+          },
+          {
+            "AI Prompt Keywords": "Design a minimalist landing page. Use: white space, geometric layouts, sans-serif fonts, high contrast, grid-based structure, essential elements only. Avoid shadows and gradients. Focus on clarity and functionality.",
+            "Accessibility": "✓ WCAG AAA",
+            "Best For": "Enterprise apps, dashboards, documentation sites, SaaS platforms, professional tools",
+            "CSS/Technical Keywords": "display: grid, gap: 2rem, font-family: sans-serif, color: #000 or #FFF, max-width: 1200px, clean borders, no box-shadow unless necessary",
+            "Complexity": "Low",
+            "Design System Variables": "--spacing: 2rem, --border-radius: 0px, --font-weight: 400-700, --shadow: none, --accent-color: single primary only",
+            "Effects & Animation": "Subtle hover (200-250ms), smooth transitions, sharp shadows if any, clear type hierarchy, fast loading",
+            "Framework Compatibility": "Tailwind 10/10, Bootstrap 9/10, MUI 9/10",
+            "Implementation Checklist": "☐ Grid-based layout 12-16 columns, ☐ Typography hierarchy clear, ☐ No unnecessary decorations, ☐ WCAG AAA contrast verified, ☐ Mobile responsive grid",
+            "Keywords": "Clean, simple, spacious, functional, white space, high contrast, geometric, sans-serif, grid-based, essential",
+            "Performance": "⚡ Excellent",
+            "Primary Colors": "Monochromatic, Black #000000, White #FFFFFF",
+            "Style Category": "Minimalism & Swiss Style",
+            "Type": "General"
+          },
+          {
+            "AI Prompt Keywords": "Design a financial dashboard. Use: revenue/expense charts, profit margins, budget vs actual, cash flow waterfall, financial ratios, audit trail table, currency formatting, period comparisons.",
+            "Accessibility": "✓ WCAG AAA",
+            "Best For": "Financial reporting, accounting dashboards, portfolio tracking, budget monitoring, banking analytics",
+            "CSS/Technical Keywords": "number formatting (Intl.NumberFormat), waterfall chart (positive/negative bars), variance coloring, table with totals row, sparkline for trends, sticky column headers",
+            "Complexity": "Medium",
+            "Design System Variables": "--currency-symbol: $, --decimal-places: 2, --profit-color: #22C55E, --loss-color: #EF4444, --variance-threshold: 10%, --table-header-bg: #F3F4F6",
+            "Effects & Animation": "Number animations (count-up), trend direction indicators, percentage change animations, profit/loss color transitions",
+            "Framework Compatibility": "Recharts 9/10, Chart.js 9/10, D3.js 10/10",
+            "Implementation Checklist": "☐ Currency formatted, ☐ Decimals consistent, ☐ P&L clear, ☐ Budget variance shown, ☐ Audit trail complete, ☐ Export to Excel",
+            "Keywords": "Revenue metrics, profit/loss visualization, budget tracking, financial ratios, portfolio performance, cash flow, audit trail",
+            "Performance": "⚡ Excellent",
+            "Primary Colors": "Financial colors: profit (green #22C55E), loss (red #EF4444), neutral (grey), trust (dark blue #003366)",
+            "Style Category": "Financial Dashboard",
+            "Type": "BI/Analytics"
+          }
+        ]
+      },
+      "processExit": 0
+    },
+    {
+      "case": "design-5",
+      "mode": "package",
+      "ok": true,
+      "result": {
+        "design_system": {
+          "anti_patterns": "Ornate design + No filtering",
+          "category": "Analytics Dashboard",
+          "colors": {
+            "background": "#F8FAFC",
+            "cta": "#F59E0B",
+            "notes": "Blue data + amber highlights",
+            "primary": "#1E40AF",
+            "secondary": "#3B82F6",
+            "text": "#1E3A8A"
+          },
+          "decision_rules": {
+            "if_large_dataset": "virtualize-lists",
+            "must_have": "data-export"
+          },
+          "key_effects": "Hover tooltips, chart zoom on click, row highlighting on hover, smooth filter animations, data loading spinners",
+          "pattern": {
+            "color_strategy": "Adaptive based on user data. A/B test color variations per segment.",
+            "conversion": "20%+ conversion with personalization. Requires analytics integration. Fallback for new users.",
+            "cta_placement": "Context-aware placement based on user segment",
+            "name": "AI Personalization Landing",
+            "sections": "1. Dynamic hero (personalized), 2. Relevant features, 3. Tailored testimonials, 4. Smart CTA"
+          },
+          "project_name": "Course Board",
+          "severity": "HIGH",
+          "style": {
+            "accessibility": "✓ WCAG AA",
+            "best_for": "Business intelligence dashboards, financial analytics, enterprise reporting, operational dashboards, data warehousing",
+            "effects": "Hover tooltips, chart zoom on click, row highlighting on hover, smooth filter animations, data loading spinners",
+            "keywords": "Multiple charts/widgets, data tables, KPI cards, minimal padding, grid layout, space-efficient, maximum data visibility",
+            "name": "Data-Dense Dashboard",
+            "performance": "⚡ Excellent",
+            "type": "BI/Analytics"
+          },
+          "typography": {
+            "best_for": "Dashboards, analytics, data visualization, admin panels",
+            "body": "Fira Sans",
+            "css_import": "@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Fira+Sans:wght@300;400;500;600;700&display=swap');",
+            "google_fonts_url": "https://fonts.google.com/share?selection.family=Fira+Code:wght@400;500;600;700|Fira+Sans:wght@300;400;500;600;700",
+            "heading": "Fira Code",
+            "mood": "dashboard, data, analytics, code, technical, precise"
+          }
+        },
+        "files": {
+          "design-system/MASTER.md": "# Design System Master File\n\n> **LOGIC:** When building a specific page, first check `design-system/pages/[page-name].md`.\n> If that file exists, its rules **override** this Master file.\n> If not, strictly follow the rules below.\n\n---\n\n**Project:** Course Board\n**Generated:** 2026-12-11 12:00:00\n**Category:** Analytics Dashboard\n\n---\n\n## Global Rules\n\n### Color Palette\n\n| Role | Hex | CSS Variable |\n|------|-----|--------------|\n| Primary | `#1E40AF` | `--color-primary` |\n| Secondary | `#3B82F6` | `--color-secondary` |\n| CTA/Accent | `#F59E0B` | `--color-cta` |\n| Background | `#F8FAFC` | `--color-background` |\n| Text | `#1E3A8A` | `--color-text` |\n\n**Color Notes:** Blue data + amber highlights\n\n### Typography\n\n- **Heading Font:** Fira Code\n- **Body Font:** Fira Sans\n- **Mood:** dashboard, data, analytics, code, technical, precise\n- **Google Fonts:** [Fira Code + Fira Sans](https://fonts.google.com/share?selection.family=Fira+Code:wght@400;500;600;700|Fira+Sans:wght@300;400;500;600;700)\n\n**CSS Import:**\n```css\n@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Fira+Sans:wght@300;400;500;600;700&display=swap');\n```\n\n### Spacing Variables\n\n| Token | Value | Usage |\n|-------|-------|-------|\n| `--space-xs` | `4px` / `0.25rem` | Tight gaps |\n| `--space-sm` | `8px` / `0.5rem` | Icon gaps, inline spacing |\n| `--space-md` | `16px` / `1rem` | Standard padding |\n| `--space-lg` | `24px` / `1.5rem` | Section padding |\n| `--space-xl` | `32px` / `2rem` | Large gaps |\n| `--space-2xl` | `48px` / `3rem` | Section margins |\n| `--space-3xl` | `64px` / `4rem` | Hero padding |\n\n### Shadow Depths\n\n| Level | Value | Usage |\n|-------|-------|-------|\n| `--shadow-sm` | `0 1px 2px rgba(0,0,0,0.05)` | Subtle lift |\n| `--shadow-md` | `0 4px 6px rgba(0,0,0,0.1)` | Cards, buttons |\n| `--shadow-lg` | `0 10px 15px rgba(0,0,0,0.1)` | Modals, dropdowns |\n| `--shadow-xl` | `0 20px 25px rgba(0,0,0,0.15)` | Hero images, featured cards |\n\n---\n\n## Component Specs\n\n### Buttons\n\n```css\n/* Primary Button */\n.btn-primary {\n  background: #F59E0B;\n  color: white;\n  padding: 12px 24px;\n  border-radius: 8px;\n  font-weight: 600;\n  transition: all 200ms ease;\n  cursor: pointer;\n}\n\n.btn-primary:hover {\n  opacity: 0.9;\n  transform: translateY(-1px);\n}\n\n/* Secondary Button */\n.btn-secondary {\n  background: transparent;\n  color: #1E40AF;\n  border: 2px solid #1E40AF;\n  padding: 12px 24px;\n  border-radius: 8px;\n  font-weight: 600;\n  transition: all 200ms ease;\n  cursor: pointer;\n}\n```\n\n### Cards\n\n```css\n.card {\n  background: #F8FAFC;\n  border-radius: 12px;\n  padding: 24px;\n  box-shadow: var(--shadow-md);\n  transition: all 200ms ease;\n  cursor: pointer;\n}\n\n.card:hover {\n  box-shadow: var(--shadow-lg);\n  transform: translateY(-2px);\n}\n```\n\n### Inputs\n\n```css\n.input {\n  padding: 12px 16px;\n  border: 1px solid #E2E8F0;\n  border-radius: 8px;\n  font-size: 16px;\n  transition: border-color 200ms ease;\n}\n\n.input:focus {\n  border-color: #1E40AF;\n  outline: none;\n  box-shadow: 0 0 0 3px #1E40AF20;\n}\n```\n\n### Modals\n\n```css\n.modal-overlay {\n  background: rgba(0, 0, 0, 0.5);\n  backdrop-filter: blur(4px);\n}\n\n.modal {\n  background: white;\n  border-radius: 16px;\n  padding: 32px;\n  box-shadow: var(--shadow-xl);\n  max-width: 500px;\n  width: 90%;\n}\n```\n\n---\n\n## Style Guidelines\n\n**Style:** Data-Dense Dashboard\n\n**Keywords:** Multiple charts/widgets, data tables, KPI cards, minimal padding, grid layout, space-efficient, maximum data visibility\n\n**Best For:** Business intelligence dashboards, financial analytics, enterprise reporting, operational dashboards, data warehousing\n\n**Key Effects:** Hover tooltips, chart zoom on click, row highlighting on hover, smooth filter animations, data loading spinners\n\n### Page Pattern\n\n**Pattern Name:** AI Personalization Landing\n\n- **Conversion Strategy:** 20%+ conversion with personalization. Requires analytics integration. Fallback for new users.\n- **CTA Placement:** Context-aware placement based on user segment\n- **Section Order:** 1. Dynamic hero (personalized), 2. Relevant features, 3. Tailored testimonials, 4. Smart CTA\n\n---\n\n## Anti-Patterns (Do NOT Use)\n\n- ❌ Ornate design\n- ❌ No filtering\n\n### Additional Forbidden Patterns\n\n- ❌ **Emojis as icons** — Use SVG icons (Heroicons, Lucide, Simple Icons)\n- ❌ **Missing cursor:pointer** — All clickable elements must have cursor:pointer\n- ❌ **Layout-shifting hovers** — Avoid scale transforms that shift layout\n- ❌ **Low contrast text** — Maintain 4.5:1 minimum contrast ratio\n- ❌ **Instant state changes** — Always use transitions (150-300ms)\n- ❌ **Invisible focus states** — Focus states must be visible for a11y\n\n---\n\n## Pre-Delivery Checklist\n\nBefore delivering any UI code, verify:\n\n- [ ] No emojis used as icons (use SVG instead)\n- [ ] All icons from consistent icon set (Heroicons/Lucide)\n- [ ] `cursor-pointer` on all clickable elements\n- [ ] Hover states with smooth transitions (150-300ms)\n- [ ] Light mode: text contrast 4.5:1 minimum\n- [ ] Focus states visible for keyboard navigation\n- [ ] `prefers-reduced-motion` respected\n- [ ] Responsive: 375px, 768px, 1024px, 1440px\n- [ ] No content hidden behind fixed navbars\n- [ ] No horizontal scroll on mobile\n",
+          "design-system/pages/overview.md": "# Overview Page Overrides\n\n> **PROJECT:** Course Board\n> **Generated:** 2026-12-11 12:00:00\n> **Page Type:** Dashboard / Data View\n\n> ⚠️ **IMPORTANT:** Rules in this file **override** the Master file (`design-system/MASTER.md`).\n> Only deviations from the Master are documented here. For all other rules, refer to the Master.\n\n---\n\n## Page-Specific Rules\n\n### Layout Overrides\n\n- **Max Width:** 1400px or full-width\n- **Grid:** 12-column grid for data flexibility\n- **Sections:** 1. Hero, 2. Problem statement, 3. Solution overview, 4. Testimonials carousel, 5. CTA\n\n### Spacing Overrides\n\n- **Content Density:** High — optimize for information display\n\n### Typography Overrides\n\n- No overrides — use Master typography\n\n### Color Overrides\n\n- **Strategy:** Hero: Brand color. Testimonials: Light bg #F5F5F5. Quotes: Italic, muted color #666. CTA: Vibrant\n\n### Component Overrides\n\n- No overrides — use Master component specs\n\n---\n\n## Page-Specific Components\n\n- No unique components for this page\n\n---\n\n## Recommendations\n\n- Effects: Real-time chart animations, alert pulse/glow, status indicator blink animation, smooth data stream updates, loading effect\n- CTA Placement: Hero (sticky) + Post-testimonials\n"
+        },
+        "formatted": "## Design System: Course Board\n\n### Pattern\n- **Name:** AI Personalization Landing\n- **Conversion Focus:** 20%+ conversion with personalization. Requires analytics integration. Fallback for new users.\n- **CTA Placement:** Context-aware placement based on user segment\n- **Color Strategy:** Adaptive based on user data. A/B test color variations per segment.\n- **Sections:** 1. Dynamic hero (personalized), 2. Relevant features, 3. Tailored testimonials, 4. Smart CTA\n\n### Style\n- **Name:** Data-Dense Dashboard\n- **Keywords:** Multiple charts/widgets, data tables, KPI cards, minimal padding, grid layout, space-efficient, maximum data visibility\n- **Best For:** Business intelligence dashboards, financial analytics, enterprise reporting, operational dashboards, data warehousing\n- **Performance:** ⚡ Excellent | **Accessibility:** ✓ WCAG AA\n\n### Colors\n| Role | Hex |\n|------|-----|\n| Primary | #1E40AF |\n| Secondary | #3B82F6 |\n| CTA | #F59E0B |\n| Background | #F8FAFC |\n| Text | #1E3A8A |\n\n*Notes: Blue data + amber highlights*\n\n### Typography\n- **Heading:** Fira Code\n- **Body:** Fira Sans\n- **Mood:** dashboard, data, analytics, code, technical, precise\n- **Best For:** Dashboards, analytics, data visualization, admin panels\n- **Google Fonts:** https://fonts.google.com/share?selection.family=Fira+Code:wght@400;500;600;700|Fira+Sans:wght@300;400;500;600;700\n- **CSS Import:**\n```css\n@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Fira+Sans:wght@300;400;500;600;700&display=swap');\n```\n\n### Key Effects\nHover tooltips, chart zoom on click, row highlighting on hover, smooth filter animations, data loading spinners\n\n### Avoid (Anti-patterns)\n- Ornate design\n- No filtering\n\n### Pre-Delivery Checklist\n- [ ] No emojis as icons (use SVG: Heroicons/Lucide)\n- [ ] cursor-pointer on all clickable elements\n- [ ] Hover states with smooth transitions (150-300ms)\n- [ ] Light mode: text contrast 4.5:1 minimum\n- [ ] Focus states visible for keyboard nav\n- [ ] prefers-reduced-motion respected\n- [ ] Responsive: 375px, 768px, 1024px, 1440px\n"
+      },
+      "processExit": 0
+    }
+  ],
+  "manualImportEdges": {
+    "isolatedFile": {
+      "ok": false,
+      "errorType": "ModuleNotFoundError",
+      "error": "No module named 'core'",
+      "processExit": 1
+    },
+    "scriptpathPage": {
+      "ok": false,
+      "errorType": "ImportError",
+      "error": "attempted relative import with no known parent package",
+      "processExit": 1
+    }
+  },
+  "frozenExportClock": "2026-12-11 12:00:00, same clock injected in all three local implementations",
+  "systemXiaoyiModelCalls": "not-run",
+  "systemRuntimeDelegation": "not-run",
+  "platformImport": "not-run",
+  "marketReview": "not-submitted",
+  "passed": true
+}

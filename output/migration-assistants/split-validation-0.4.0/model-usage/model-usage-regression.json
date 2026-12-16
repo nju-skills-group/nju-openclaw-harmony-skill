@@ -1,0 +1,139 @@
+{
+  "scope": "pinned source -> AST offline adaptation -> real ZIP -> local original/manual/generated behaviour comparison",
+  "sourceZipSha256": "f4cecea27f1f54c562ffd99777b72f6361aa1d43f13e7b0a8991d6627ca16b28",
+  "sourceScriptSha256": "cd13c65d9d10faaff20bdf40d5f45f6d26a29dacc3e13d8a1e481a3a8a0f4874",
+  "jobPath": "D:\\desk\\skill\\output\\migration-assistants\\split-validation-0.4.0\\model-usage\\jobs\\migration-c93f5dc84fe2401db825533149ca544b",
+  "artifact": {
+    "built": true,
+    "zip_path": "D:\\desk\\skill\\output\\migration-assistants\\split-validation-0.4.0\\model-usage\\jobs\\migration-c93f5dc84fe2401db825533149ca544b\\output\\model-usage-regenerated-0.1.0.zip",
+    "manifest_path": "D:\\desk\\skill\\output\\migration-assistants\\split-validation-0.4.0\\model-usage\\jobs\\migration-c93f5dc84fe2401db825533149ca544b\\output\\manifest.json",
+    "companion_path": "D:\\desk\\skill\\output\\migration-assistants\\split-validation-0.4.0\\model-usage\\jobs\\migration-c93f5dc84fe2401db825533149ca544b\\companion",
+    "sha256": "9fad3cea6576109ece968a9b1e2251da13d94aa2564ba032295c2e38873b723b",
+    "targetExecution": "not-run"
+  },
+  "comparisons": [
+    {
+      "id": "R01",
+      "arguments": [
+        "--provider",
+        "codex",
+        "--mode",
+        "all",
+        "--format",
+        "json"
+      ],
+      "sourceExit": 0,
+      "candidateExit": 0,
+      "manualExit": 0,
+      "stdoutByteEqual": true,
+      "candidateStdout": "{\"provider\": \"codex\", \"mode\": \"all\", \"models\": [{\"model\": \"sample-orchid-7k2m\", \"totalCostUSD\": 4.0}, {\"model\": \"sample-fern-8f3n\", \"totalCostUSD\": 3.5}]}\r\n"
+    },
+    {
+      "id": "R02",
+      "arguments": [
+        "--provider",
+        "codex",
+        "--mode",
+        "current",
+        "--format",
+        "json"
+      ],
+      "sourceExit": 0,
+      "candidateExit": 0,
+      "manualExit": 0,
+      "stdoutByteEqual": true,
+      "candidateStdout": "{\"provider\": \"codex\", \"mode\": \"current\", \"model\": \"sample-orchid-7k2m\", \"latestModelDate\": \"2026-11-15\", \"totalCostUSD\": 4.0, \"latestDayCostUSD\": 2.75, \"latestDayCostDate\": \"2026-11-15\", \"dailyRowCount\": 2}\r\n"
+    },
+    {
+      "id": "R03",
+      "arguments": [
+        "--provider",
+        "claude",
+        "--mode",
+        "all",
+        "--format",
+        "json"
+      ],
+      "sourceExit": 0,
+      "candidateExit": 0,
+      "manualExit": 0,
+      "stdoutByteEqual": true,
+      "candidateStdout": "{\"provider\": \"claude\", \"mode\": \"all\", \"models\": [{\"model\": \"sample-cedar-4m8q\", \"totalCostUSD\": 0.75}]}\r\n"
+    },
+    {
+      "id": "R04",
+      "arguments": [
+        "--provider",
+        "claude",
+        "--mode",
+        "current",
+        "--format",
+        "json"
+      ],
+      "sourceExit": 0,
+      "candidateExit": 0,
+      "manualExit": 0,
+      "stdoutByteEqual": true,
+      "candidateStdout": "{\"provider\": \"claude\", \"mode\": \"current\", \"model\": \"sample-cedar-4m8q\", \"latestModelDate\": \"2026-11-15\", \"totalCostUSD\": 0.75, \"latestDayCostUSD\": 0.75, \"latestDayCostDate\": \"2026-11-15\", \"dailyRowCount\": 1}\r\n"
+    },
+    {
+      "id": "R05",
+      "arguments": [
+        "--provider",
+        "codex",
+        "--mode",
+        "current",
+        "--model",
+        "sample-fern-8f3n",
+        "--format",
+        "json"
+      ],
+      "sourceExit": 0,
+      "candidateExit": 0,
+      "manualExit": 0,
+      "stdoutByteEqual": true,
+      "candidateStdout": "{\"provider\": \"codex\", \"mode\": \"current\", \"model\": \"sample-fern-8f3n\", \"latestModelDate\": null, \"totalCostUSD\": 3.5, \"latestDayCostUSD\": 0.5, \"latestDayCostDate\": \"2026-11-15\", \"dailyRowCount\": 2}\r\n"
+    },
+    {
+      "id": "R06",
+      "arguments": [
+        "--provider",
+        "codex",
+        "--mode",
+        "all"
+      ],
+      "sourceExit": 0,
+      "candidateExit": 0,
+      "manualExit": 0,
+      "stdoutByteEqual": true,
+      "candidateStdout": "Provider: codex\r\nModels:\r\n- sample-orchid-7k2m: $4.00\r\n- sample-fern-8f3n: $3.50\r\n"
+    },
+    {
+      "id": "R07",
+      "arguments": [
+        "--provider",
+        "codex",
+        "--mode",
+        "all",
+        "--days",
+        "365",
+        "--format",
+        "json"
+      ],
+      "sourceExit": 0,
+      "candidateExit": 0,
+      "manualExit": 0,
+      "stdoutByteEqual": true,
+      "candidateStdout": "{\"provider\": \"codex\", \"mode\": \"all\", \"models\": [{\"model\": \"sample-orchid-7k2m\", \"totalCostUSD\": 4.0}, {\"model\": \"sample-fern-8f3n\", \"totalCostUSD\": 3.5}]}\r\n"
+    }
+  ],
+  "bomInputPassed": true,
+  "providerMismatchRejected": true,
+  "missingInputRejected": true,
+  "upstreamUnitExit": 0,
+  "upstreamUnitLog": "test_aggregate_costs_ignores_bool_and_non_finite (test_model_usage.TestModelUsage.test_aggregate_costs_ignores_bool_and_non_finite) ... ok\r\ntest_coerce_finite_cost_accepts_numbers_and_numeric_strings (test_model_usage.TestModelUsage.test_coerce_finite_cost_accepts_numbers_and_numeric_strings) ... ok\r\ntest_coerce_finite_cost_rejects_booleans (test_model_usage.TestModelUsage.test_coerce_finite_cost_rejects_booleans) ... ok\r\ntest_coerce_finite_cost_rejects_non_finite (test_model_usage.TestModelUsage.test_coerce_finite_cost_rejects_non_finite) ... ok\r\ntest_coerce_finite_cost_rejects_unusable_values (test_model_usage.TestModelUsage.test_coerce_finite_cost_rejects_unusable_values) ... ok\r\ntest_filter_by_days_keeps_recent_entries (test_model_usage.TestModelUsage.test_filter_by_days_keeps_recent_entries) ... ok\r\ntest_latest_day_cost_accepts_numeric_string (test_model_usage.TestModelUsage.test_latest_day_cost_accepts_numeric_string) ... ok\r\ntest_latest_day_cost_rejects_non_finite (test_model_usage.TestModelUsage.test_latest_day_cost_rejects_non_finite) ... ok\r\ntest_pick_current_model_ignores_bool_and_non_finite (test_model_usage.TestModelUsage.test_pick_current_model_ignores_bool_and_non_finite) ... ok\r\ntest_pick_current_model_scores_numeric_string_costs (test_model_usage.TestModelUsage.test_pick_current_model_scores_numeric_string_costs) ... ok\r\ntest_positive_int_accepts_valid_numbers (test_model_usage.TestModelUsage.test_positive_int_accepts_valid_numbers) ... ok\r\ntest_positive_int_rejects_zero_and_negative (test_model_usage.TestModelUsage.test_positive_int_rejects_zero_and_negative) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 12 tests in 0.008s\r\n\r\nOK\r\n",
+  "xiaoyiModelOrchestration": "not-run",
+  "systemXiaoyiDelegation": "not-run",
+  "marketPublication": "not-submitted",
+  "passed": true
+}

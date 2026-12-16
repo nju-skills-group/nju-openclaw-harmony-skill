@@ -1,0 +1,5 @@
+# Package verification compares license bytes and published file hashes.
+/LICENSE text eol=lf
+code/ports/migration-assistants/platform/** -text
+code/ports/migration-assistants/runtime/** -text
+code/ports/ui-ux-pro-max/source-upstream/b2a05ec/** -text

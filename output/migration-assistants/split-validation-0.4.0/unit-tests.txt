@@ -1,0 +1,40 @@
+test_both_real_packages_validate (test_build.PackageTests.test_both_real_packages_validate) ... ok
+test_rejects_accidental_test_or_secret_file (test_build.PackageTests.test_rejects_accidental_test_or_secret_file) ... ok
+test_rejects_duplicate_json_field (test_build.PackageTests.test_rejects_duplicate_json_field) ... ok
+test_rejects_duplicate_yaml_field (test_build.PackageTests.test_rejects_duplicate_yaml_field) ... ok
+test_rejects_invalid_version (test_build.PackageTests.test_rejects_invalid_version) ... ok
+test_rejects_missing_license (test_build.PackageTests.test_rejects_missing_license) ... ok
+test_rejects_missing_module (test_build.PackageTests.test_rejects_missing_module) ... ok
+test_rejects_name_mismatch (test_build.PackageTests.test_rejects_name_mismatch) ... ok
+test_rejects_oversized_description (test_build.PackageTests.test_rejects_oversized_description) ... ok
+test_rejects_unprovided_business_tool (test_build.PackageTests.test_rejects_unprovided_business_tool) ... ok
+test_rejects_wrong_execution_location (test_build.PackageTests.test_rejects_wrong_execution_location) ... ok
+test_zip_rebuild_is_identical_and_round_trips (test_build.PackageTests.test_zip_rebuild_is_identical_and_round_trips) ... ok
+test_diagnosis_rejects_mutating_operations_without_side_effects (test_role_boundaries.RoleBoundaryTests.test_diagnosis_rejects_mutating_operations_without_side_effects) ... ok
+test_diagnostic_module_does_not_contain_hidden_migration_functions (test_role_boundaries.RoleBoundaryTests.test_diagnostic_module_does_not_contain_hidden_migration_functions) ... ok
+test_diagnostic_zip_has_no_migration_code_or_recipe_resources (test_role_boundaries.RoleBoundaryTests.test_diagnostic_zip_has_no_migration_code_or_recipe_resources) ... ok
+test_porting_package_can_build_without_importing_diagnostic_package (test_role_boundaries.RoleBoundaryTests.test_porting_package_can_build_without_importing_diagnostic_package) ... ok
+test_readonly_inspection_does_not_extract_or_execute_source (test_role_boundaries.RoleBoundaryTests.test_readonly_inspection_does_not_extract_or_execute_source) ... ok
+test_build_refuses_modified_upstream_license (test_runtime.RuntimeTests.test_build_refuses_modified_upstream_license) ... ok
+test_build_refuses_python_syntax_error (test_runtime.RuntimeTests.test_build_refuses_python_syntax_error) ... ok
+test_build_refuses_unimplemented_required_capability (test_runtime.RuntimeTests.test_build_refuses_unimplemented_required_capability) ... ok
+test_cli_roundtrips_unicode_through_a_gbk_host_pipe (test_runtime.RuntimeTests.test_cli_roundtrips_unicode_through_a_gbk_host_pipe) ... ok
+test_companion_service_is_not_silently_published_in_skill_zip (test_runtime.RuntimeTests.test_companion_service_is_not_silently_published_in_skill_zip) ... ok
+test_does_not_apply_a_pinned_recipe_to_unrelated_python (test_runtime.RuntimeTests.test_does_not_apply_a_pinned_recipe_to_unrelated_python) ... ok
+test_inspects_code_without_importing_unknown_dependency (test_runtime.RuntimeTests.test_inspects_code_without_importing_unknown_dependency) ... ok
+test_local_import_adapter_handles_nested_imports_and_is_idempotent (test_runtime.RuntimeTests.test_local_import_adapter_handles_nested_imports_and_is_idempotent) ... ok
+test_preservation_cannot_silently_point_to_a_nonexistent_path (test_runtime.RuntimeTests.test_preservation_cannot_silently_point_to_a_nonexistent_path) ... ok
+test_preserved_binary_resources_cannot_be_dropped (test_runtime.RuntimeTests.test_preserved_binary_resources_cannot_be_dropped) ... ok
+test_prevents_writes_outside_candidate (test_runtime.RuntimeTests.test_prevents_writes_outside_candidate) ... ok
+test_records_real_script_modification_and_diff (test_runtime.RuntimeTests.test_records_real_script_modification_and_diff) ... ok
+test_rejects_zip_case_collision (test_runtime.RuntimeTests.test_rejects_zip_case_collision) ... ok
+test_rejects_zip_traversal (test_runtime.RuntimeTests.test_rejects_zip_traversal) ... ok
+test_reports_missing_skill_as_validation_failure (test_runtime.RuntimeTests.test_reports_missing_skill_as_validation_failure) ... ok
+test_requires_selection_for_multiple_skills (test_runtime.RuntimeTests.test_requires_selection_for_multiple_skills) ... ok
+test_roundtrip_preserves_binary_resources_and_source (test_runtime.RuntimeTests.test_roundtrip_preserves_binary_resources_and_source) ... ok
+test_source_tampering_is_detected (test_runtime.RuntimeTests.test_source_tampering_is_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 5.901s
+
+OK
