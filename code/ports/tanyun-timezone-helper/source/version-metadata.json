@@ -1,0 +1,103 @@
+{
+  "skill": {
+    "slug": "timezone-helper",
+    "displayName": "Timezone Helper"
+  },
+  "version": {
+    "version": "1.0.0",
+    "createdAt": 1774013621739,
+    "changelog": "Initial release of timezone-helper.\n\n- Provides time zone conversion, current world clock, and meeting planning across time zones.\n- Includes built-in IANA timezone data for 200+ cities; works fully offline with no dependencies.\n- Supports daylight saving time information and transitions for major regions.\n- Offers detailed output formats: single conversion, world clock, meeting planner, and DST queries.\n- Handles ambiguous abbreviations and partial city names with internal mapping logic.\n- Designed for ease of use—works anywhere, no API key or scripting required.",
+    "changelogSource": "auto",
+    "license": "MIT-0",
+    "files": [
+      {
+        "path": "LICENSE.txt",
+        "size": 533,
+        "sha256": "075d3caa6b49b892db8b162e58589649c501c6866066d4c1d8832eafb3242fa7",
+        "contentType": "text/plain"
+      },
+      {
+        "path": "SKILL.md",
+        "size": 6701,
+        "sha256": "00450b770985f6503277cb66c618c8d87895e25deb990361245e880f42f21531",
+        "contentType": "text/markdown"
+      },
+      {
+        "path": "references/cities.md",
+        "size": 14789,
+        "sha256": "bbd63e149e1f73575fa0960b1b47e87ddd160cb6dc70869215bd490fe1853df0",
+        "contentType": "text/markdown"
+      },
+      {
+        "path": "skill-card.md",
+        "size": 1751,
+        "sha256": "3c81b8c9714689bfccb0e590ad3ae93c5a7bc09b9105c7e0e45d1e7f7c0ba4e7",
+        "contentType": "text/markdown"
+      }
+    ],
+    "security": {
+      "status": "clean",
+      "hasWarnings": false,
+      "checkedAt": 1789419514001,
+      "model": null,
+      "hasScanResult": true,
+      "sha256hash": "fdef14eb76d638b3efc07f0c604a46ec3dd926a3c01c0864cd092fa61a7b5687",
+      "scanners": {
+        "skillspector": {
+          "status": "clean",
+          "normalizedStatus": "clean",
+          "score": 0,
+          "severity": "LOW",
+          "recommendation": "CAUTION",
+          "issueCount": 0,
+          "checkedAt": 1789419514001
+        },
+        "llm": {
+          "status": "clean",
+          "verdict": "benign",
+          "normalizedStatus": "clean",
+          "confidence": "high",
+          "summary": "This is an offline time-zone helper made of Markdown reference material with no scripts, credentials, network access, persistence, or hidden behavior.",
+          "dimensions": [
+            {
+              "detail": "The skill is explicitly offline and does not request API keys, network calls, credentials, local profile data, or broad filesystem access.",
+              "label": "Credentials",
+              "name": "environment_proportionality",
+              "rating": "ok"
+            },
+            {
+              "detail": "The package consists of Markdown/reference text and a license file; SkillSpector metadata reports no executable scripts and inspection found no install commands or dependencies.",
+              "label": "Install Mechanism",
+              "name": "install_mechanism",
+              "rating": "ok"
+            },
+            {
+              "detail": "Runtime instructions stay within resolving locations, applying UTC offsets, handling DST, and formatting answers; there are no prompt overrides, tool hijacking instructions, or unrelated agent-control behavior.",
+              "label": "Instruction Scope",
+              "name": "instruction_scope",
+              "rating": "ok"
+            },
+            {
+              "detail": "No persistence, background workers, scheduled tasks, privilege escalation, file mutation, or memory-writing behavior is present.",
+              "label": "Persistence & Privilege",
+              "name": "persistence_privilege",
+              "rating": "ok"
+            },
+            {
+              "detail": "The stated purpose is time-zone conversion, world clocks, meeting planning, and DST guidance; the artifacts contain only instructions and a city-to-IANA-time-zone mapping that directly support that purpose.",
+              "label": "Purpose & Capability",
+              "name": "purpose_capability",
+              "rating": "ok"
+            }
+          ],
+          "guidance": "This looks safe to install from a security perspective. Treat its time-zone and DST data as a convenience reference, not an authority for high-stakes scheduling, because time-zone rules can change and the skill itself notes that precise current-time answers depend on the system clock.",
+          "findings": null,
+          "agenticRiskFindings": null,
+          "riskSummary": null,
+          "model": null,
+          "checkedAt": 1789419514001
+        }
+      }
+    }
+  }
+}

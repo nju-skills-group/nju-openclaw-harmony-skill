@@ -1,0 +1,15 @@
+请使用 tanyun-timezone-helper 技能处理下面的 JSON，只返回最终 JSON 对象。
+
+{
+  "action": "convert",
+  "source": {
+    "local": "2026-11-01T01:30",
+    "city": "New York"
+  },
+  "targets": [
+    {
+      "id": "北京",
+      "offset": "UTC+08:00"
+    }
+  ]
+}

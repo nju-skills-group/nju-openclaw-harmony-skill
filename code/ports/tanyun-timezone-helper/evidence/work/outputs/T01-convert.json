@@ -1,0 +1,1 @@
+{"skill":"tanyun-timezone-helper","version":"0.1.1","status":"ok","result":{"utc":"2027-01-01T04:30Z","targets":[{"id":"北京","offset":"UTC+08:00","local":"2027-01-01T12:30"},{"id":"UTC","offset":"UTC+00:00","local":"2027-01-01T04:30"}]},"error":null}
